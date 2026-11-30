@@ -1,0 +1,2222 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-PROSPECTIVE-2",
+  "version": "HBT-1.4-INTERNATIONAL-CONTEXT-2.1-VENUE-IDENTITY",
+  "generatedAt": "2026-11-30T23:43:15.370354Z",
+  "targetDate": "2026-12-01",
+  "source": "hbt_international_challenger_2026-12-01.json",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "postKickoffRowsExcludedFromProspectiveEvidence": true,
+    "venueContextMustBeVerifiedForCleanProspectiveEvidence": true,
+    "thirdCountryVenueRemovesNominalHomeAdvantage": true,
+    "officialXIIsContextOnlyUntilValidated": true,
+    "automaticPromotion": false,
+    "automaticFunding": false
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2026-12-01"
+    ],
+    "selectedParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8842945020773297,
+      "brier": 0.5206899405328139,
+      "accuracy": 0.6026258205689278,
+      "topPickECE": 0.01644032866381879
+    },
+    "holdout": {
+      "n": 1629,
+      "logLoss": 0.8411941107423547,
+      "brier": 0.4926825814470375,
+      "accuracy": 0.61817065684469,
+      "topPickECE": 0.02864905490448507
+    },
+    "holdoutBaseline": {
+      "n": 1629,
+      "logLoss": 1.0446804347632856,
+      "brier": 0.6296041143860024,
+      "accuracy": 0.4849600982197667,
+      "topPickECE": 0.0029201869115534906
+    },
+    "competitiveHoldout": {
+      "n": 1160,
+      "logLoss": 0.8249887446193919,
+      "brier": 0.48178403084413607,
+      "accuracy": 0.6310344827586207,
+      "topPickECE": 0.035617502286695205
+    },
+    "friendlyHoldout": {
+      "n": 469,
+      "logLoss": 0.8812756133066083,
+      "brier": 0.5196384848572009,
+      "accuracy": 0.5863539445628998,
+      "topPickECE": 0.02180709162946477
+    },
+    "beatsFixedHistoricalBaseRateOnLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation plus broader HBT-1.4 interaction/ablation validation"
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "summary": {
+    "v1InternationalRows": 12,
+    "preKickoffProspective": 12,
+    "postKickoffExcluded": 0,
+    "timingUnresolved": 0,
+    "cleanProspectiveEligible": 0,
+    "verifiedHomeCountry": 8,
+    "verifiedThirdCountryOrAway": 4,
+    "venueContextUnresolved": 0,
+    "xiProbeAttempted": 12,
+    "xiSummaryAvailable": 12,
+    "confirmedXI": 0
+  },
+  "prospectiveCandidates": [
+    {
+      "fixture": {
+        "home": "Slovenia",
+        "away": "Netherlands",
+        "kickoff": "2026-12-01T16:00:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.18335713223219732,
+        "D": 0.2492468017973867,
+        "A": 0.5673960659704159
+      },
+      "pick": "A",
+      "pickProbability": 0.5673960659704159,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.432603934029584,
+          "fairOdds": 2.3115832319999523
+        },
+        "X2": {
+          "p": 0.8166428677678026,
+          "fairOdds": 1.2245254804384476
+        },
+        "12": {
+          "p": 0.7507531982026132,
+          "fairOdds": 1.3319956576863228
+        },
+        "HOME_DNB": {
+          "winP": 0.18335713223219732,
+          "pushP": 0.2492468017973867,
+          "lossP": 0.5673960659704159,
+          "conditionalP": 0.2442309039391037,
+          "fairOdds": 4.0944859306148205
+        },
+        "AWAY_DNB": {
+          "winP": 0.5673960659704159,
+          "pushP": 0.2492468017973867,
+          "lossP": 0.18335713223219732,
+          "conditionalP": 0.7557690960608964,
+          "fairOdds": 1.3231554521242619
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1701.9167910590816,
+          "recentN": 8,
+          "goalsForMean": 1.125,
+          "goalsAgainstMean": 1.125,
+          "pointsShare": 0.375,
+          "recentOpponentEloMean": 1656.1949851194825,
+          "daysSinceMatch": 15
+        },
+        "away": {
+          "elo": 1949.7199047175225,
+          "recentN": 8,
+          "goalsForMean": 2.5,
+          "goalsAgainstMean": 1.5,
+          "pointsShare": 0.5833333333333334,
+          "recentOpponentEloMean": 1816.9286192073487,
+          "daysSinceMatch": 15
+        },
+        "eloDiffWithHomeAdvantage": -182.8031136584409
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Sportni Park Lendava",
+          "city": "Lendava",
+          "country": "Slovenia"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.18335713223219732,
+          "D": 0.2492468017973867,
+          "A": 0.5673960659704159
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.1173048396331532,
+          "D": 0.2179539490423318,
+          "A": 0.664741211324515
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916370",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T16:00:00Z",
+        "leadMinutes": 976.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916370",
+        "home": "Slovenia",
+        "away": "Netherlands",
+        "kickoff": "2026-12-01T16:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Sportni Park Lendava",
+          "city": "Lendava",
+          "country": "Slovenia"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "20921",
+            "team": "Slovenia",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "7151",
+            "team": "Netherlands",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Finland",
+        "away": "Italy",
+        "kickoff": "2026-12-01T16:30:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.13402586398944505,
+        "D": 0.2141184502514621,
+        "A": 0.6518556857590929
+      },
+      "pick": "A",
+      "pickProbability": 0.6518556857590929,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.34814431424090714,
+          "fairOdds": 2.8723720569166757
+        },
+        "X2": {
+          "p": 0.8659741360105551,
+          "fairOdds": 1.1547688994579988
+        },
+        "12": {
+          "p": 0.785881549748538,
+          "fairOdds": 1.2724563903045878
+        },
+        "HOME_DNB": {
+          "winP": 0.13402586398944505,
+          "pushP": 0.2141184502514621,
+          "lossP": 0.6518556857590929,
+          "conditionalP": 0.1705420670994629,
+          "fairOdds": 5.863655912044175
+        },
+        "AWAY_DNB": {
+          "winP": 0.6518556857590929,
+          "pushP": 0.2141184502514621,
+          "lossP": 0.13402586398944505,
+          "conditionalP": 0.8294579329005372,
+          "fairOdds": 1.205606650240951
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1562.6868059577037,
+          "recentN": 8,
+          "goalsForMean": 1.875,
+          "goalsAgainstMean": 1.5,
+          "pointsShare": 0.4166666666666667,
+          "recentOpponentEloMean": 1496.4645662471735,
+          "daysSinceMatch": 16
+        },
+        "away": {
+          "elo": 1875.085434585463,
+          "recentN": 8,
+          "goalsForMean": 1.5,
+          "goalsAgainstMean": 1.25,
+          "pointsShare": 0.6666666666666666,
+          "recentOpponentEloMean": 1680.7450560843645,
+          "daysSinceMatch": 16
+        },
+        "eloDiffWithHomeAdvantage": -247.3986286277593
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Bolt Arena",
+          "city": "Helsinki",
+          "country": "Finland"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.13402586398944505,
+          "D": 0.2141184502514621,
+          "A": 0.6518556857590929
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.08271142629438416,
+          "D": 0.18061258621114046,
+          "A": 0.7366759874944754
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916359",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T16:30:00Z",
+        "leadMinutes": 1006.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916359",
+        "home": "Finland",
+        "away": "Italy",
+        "kickoff": "2026-12-01T16:30Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Bolt Arena",
+          "city": "Helsinki",
+          "country": "Finland"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "7536",
+            "team": "Finland",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2792",
+            "team": "Italy",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Uzbekistan",
+        "away": "Ghana",
+        "kickoff": "2026-12-01T16:30:00Z",
+        "competition": "preliminary-phase",
+        "competitionSlug": "preliminary-phase"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.3971376860156782,
+        "D": 0.31959725506719605,
+        "A": 0.28326505891712583
+      },
+      "pick": "H",
+      "pickProbability": 0.3971376860156782,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.7167349410828743,
+          "fairOdds": 1.3952159196943246
+        },
+        "X2": {
+          "p": 0.6028623139843219,
+          "fairOdds": 1.6587535442230448
+        },
+        "12": {
+          "p": 0.6804027449328041,
+          "fairOdds": 1.469717762674163
+        },
+        "HOME_DNB": {
+          "winP": 0.3971376860156782,
+          "pushP": 0.31959725506719605,
+          "lossP": 0.28326505891712583,
+          "conditionalP": 0.5836803113645569,
+          "fairOdds": 1.7132666299162127
+        },
+        "AWAY_DNB": {
+          "winP": 0.28326505891712583,
+          "pushP": 0.31959725506719605,
+          "lossP": 0.3971376860156782,
+          "conditionalP": 0.41631968863544316,
+          "fairOdds": 2.4020002591702205
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1721.4767826475959,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 2.375,
+          "pointsShare": 0.25,
+          "recentOpponentEloMean": 1790.6020482126478,
+          "daysSinceMatch": 3
+        },
+        "away": {
+          "elo": 1673.2053578661837,
+          "recentN": 8,
+          "goalsForMean": 1.0,
+          "goalsAgainstMean": 0.625,
+          "pointsShare": 0.5833333333333334,
+          "recentOpponentEloMean": 1683.2837095503996,
+          "daysSinceMatch": 3
+        },
+        "eloDiffWithHomeAdvantage": 113.27142478141218
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_THIRD_COUNTRY_NEUTRAL_OR_DISPLACED",
+        "neutralSite": null,
+        "venue": {
+          "name": "Mohammed VI Football Academy",
+          "city": "Sale",
+          "country": "Morocco"
+        },
+        "venueCountryEvidence": "venue country matches neither national team; nominal home boost removed",
+        "homeAdvantageApplied": false,
+        "homeContextProbability": {
+          "H": 0.5245235726634632,
+          "D": 0.27117624456001105,
+          "A": 0.20430018277652578
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.3971376860156782,
+          "D": 0.31959725506719605,
+          "A": 0.28326505891712583
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401932298",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T16:30:00Z",
+        "leadMinutes": 1006.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401932298",
+        "home": "Uzbekistan",
+        "away": "Ghana",
+        "kickoff": "2026-12-01T16:30Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Mohammed VI Football Academy",
+          "city": "Sale",
+          "country": "Morocco"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 14611,
+          "slug": "preliminary-phase"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "21211",
+          "name": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+          "slug": "fifa.wwcq.ply",
+          "abbreviation": "WWCQ - Playoff Tournament"
+        },
+        "rosters": [
+          {
+            "teamId": "20908",
+            "team": "Uzbekistan",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2757",
+            "team": "Ghana",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "21211",
+        "name": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+        "slug": "fifa.wwcq.ply",
+        "abbreviation": "WWCQ - Playoff Tournament"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Poland",
+        "away": "Republic of Ireland",
+        "kickoff": "2026-12-01T17:00:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.4841361537313412,
+        "D": 0.28503899245551384,
+        "A": 0.23082485381314483
+      },
+      "pick": "H",
+      "pickProbability": 0.4841361537313412,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.769175146186855,
+          "fairOdds": 1.3000940097420555
+        },
+        "X2": {
+          "p": 0.5158638462686587,
+          "fairOdds": 1.93849599508318
+        },
+        "12": {
+          "p": 0.7149610075444861,
+          "fairOdds": 1.3986776753524957
+        },
+        "HOME_DNB": {
+          "winP": 0.4841361537313412,
+          "pushP": 0.28503899245551384,
+          "lossP": 0.23082485381314483,
+          "conditionalP": 0.6771504300550508,
+          "fairOdds": 1.4767767332270647
+        },
+        "AWAY_DNB": {
+          "winP": 0.23082485381314483,
+          "pushP": 0.28503899245551384,
+          "lossP": 0.4841361537313412,
+          "conditionalP": 0.32284956994494907,
+          "fairOdds": 3.0974177855355847
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1712.5563260743036,
+          "recentN": 8,
+          "goalsForMean": 1.5,
+          "goalsAgainstMean": 1.75,
+          "pointsShare": 0.375,
+          "recentOpponentEloMean": 1690.453301020105,
+          "daysSinceMatch": 14
+        },
+        "away": {
+          "elo": 1693.1696171909214,
+          "recentN": 8,
+          "goalsForMean": 1.875,
+          "goalsAgainstMean": 0.75,
+          "pointsShare": 0.625,
+          "recentOpponentEloMean": 1661.4178089505003,
+          "daysSinceMatch": 14
+        },
+        "eloDiffWithHomeAdvantage": 84.3867088833822
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Polsat Plus Arena Gdansk",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.4841361537313412,
+          "D": 0.28503899245551384,
+          "A": 0.23082485381314483
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.3584800657200655,
+          "D": 0.3285315460253001,
+          "A": 0.3129883882546345
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916353",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T17:00:00Z",
+        "leadMinutes": 1036.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916353",
+        "home": "Poland",
+        "away": "Republic of Ireland",
+        "kickoff": "2026-12-01T17:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Polsat Plus Arena Gdansk",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "19345",
+            "team": "Poland",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "4178",
+            "team": "Republic of Ireland",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Portugal",
+        "away": "Iceland",
+        "kickoff": "2026-12-01T17:00:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.8496243476491802,
+        "D": 0.11127825645621037,
+        "A": 0.03909739589460946
+      },
+      "pick": "H",
+      "pickProbability": 0.8496243476491802,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.9609026041053905,
+          "fairOdds": 1.0406881984995862
+        },
+        "X2": {
+          "p": 0.15037565235081984,
+          "fairOdds": 6.650012713940177
+        },
+        "12": {
+          "p": 0.8887217435437896,
+          "fairOdds": 1.1252115831131653
+        },
+        "HOME_DNB": {
+          "winP": 0.8496243476491802,
+          "pushP": 0.11127825645621037,
+          "lossP": 0.03909739589460946,
+          "conditionalP": 0.9560071572698243,
+          "fairOdds": 1.0460172734018132
+        },
+        "AWAY_DNB": {
+          "winP": 0.03909739589460946,
+          "pushP": 0.11127825645621037,
+          "lossP": 0.8496243476491802,
+          "conditionalP": 0.04399284273017568,
+          "fairOdds": 22.730970265626354
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1951.372284193364,
+          "recentN": 8,
+          "goalsForMean": 1.75,
+          "goalsAgainstMean": 1.25,
+          "pointsShare": 0.5833333333333334,
+          "recentOpponentEloMean": 1844.7495604431504,
+          "daysSinceMatch": 14
+        },
+        "away": {
+          "elo": 1597.9810778728306,
+          "recentN": 8,
+          "goalsForMean": 1.375,
+          "goalsAgainstMean": 1.625,
+          "pointsShare": 0.3333333333333333,
+          "recentOpponentEloMean": 1757.32363016385,
+          "daysSinceMatch": 15
+        },
+        "eloDiffWithHomeAdvantage": 418.39120632053346
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Estádio D. Afonso Henriques",
+          "city": "Guimarães",
+          "country": "Portugal"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.8496243476491802,
+          "D": 0.11127825645621037,
+          "A": 0.03909739589460946
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.7763120825137148,
+          "D": 0.15826869328640442,
+          "A": 0.06541922419988083
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916354",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T17:00:00Z",
+        "leadMinutes": 1036.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916354",
+        "home": "Portugal",
+        "away": "Iceland",
+        "kickoff": "2026-12-01T17:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Estádio D. Afonso Henriques",
+          "city": "Guimarães",
+          "country": "Portugal"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "9531",
+            "team": "Portugal",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "3683",
+            "team": "Iceland",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Ukraine",
+        "away": "England",
+        "kickoff": "2026-12-01T17:00:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.08087779173073052,
+        "D": 0.17837872460992296,
+        "A": 0.7407434836593465
+      },
+      "pick": "A",
+      "pickProbability": 0.7407434836593465,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.2592565163406535,
+          "fairOdds": 3.8571836654861045
+        },
+        "X2": {
+          "p": 0.9191222082692695,
+          "fairOdds": 1.0879946007212964
+        },
+        "12": {
+          "p": 0.821621275390077,
+          "fairOdds": 1.2171057760465551
+        },
+        "HOME_DNB": {
+          "winP": 0.08087779173073052,
+          "pushP": 0.17837872460992296,
+          "lossP": 0.7407434836593465,
+          "conditionalP": 0.09843682746936243,
+          "fairOdds": 10.158799564230582
+        },
+        "AWAY_DNB": {
+          "winP": 0.7407434836593465,
+          "pushP": 0.17837872460992296,
+          "lossP": 0.08087779173073052,
+          "conditionalP": 0.9015631725306376,
+          "fairOdds": 1.1091846145323967
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1764.7802912096133,
+          "recentN": 8,
+          "goalsForMean": 1.0,
+          "goalsAgainstMean": 1.25,
+          "pointsShare": 0.5,
+          "recentOpponentEloMean": 1711.3794547877098,
+          "daysSinceMatch": 14
+        },
+        "away": {
+          "elo": 2081.1681652321977,
+          "recentN": 8,
+          "goalsForMean": 2.625,
+          "goalsAgainstMean": 1.625,
+          "pointsShare": 0.875,
+          "recentOpponentEloMean": 1947.5153961941503,
+          "daysSinceMatch": 16
+        },
+        "eloDiffWithHomeAdvantage": -251.38787402258436
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_THIRD_COUNTRY_NEUTRAL_OR_DISPLACED",
+        "neutralSite": null,
+        "venue": {
+          "name": "Pinatar Arena",
+          "city": "Murcia",
+          "country": "Spain"
+        },
+        "venueCountryEvidence": "venue country matches neither national team; nominal home boost removed",
+        "homeAdvantageApplied": false,
+        "homeContextProbability": {
+          "H": 0.13131994622246085,
+          "D": 0.2118982842315182,
+          "A": 0.6567817695460209
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.08087779173073052,
+          "D": 0.17837872460992296,
+          "A": 0.7407434836593465
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916358",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T17:00:00Z",
+        "leadMinutes": 1036.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916358",
+        "home": "Ukraine",
+        "away": "England",
+        "kickoff": "2026-12-01T17:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Pinatar Arena",
+          "city": "Murcia",
+          "country": "Spain"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "20886",
+            "team": "Ukraine",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "5159",
+            "team": "England",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Switzerland",
+        "away": "Austria",
+        "kickoff": "2026-12-01T18:00:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.5926703965603852,
+        "D": 0.24466452921115123,
+        "A": 0.16266507422846352
+      },
+      "pick": "H",
+      "pickProbability": 0.5926703965603852,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.8373349257715365,
+          "fairOdds": 1.194265244673248
+        },
+        "X2": {
+          "p": 0.4073296034396148,
+          "fairOdds": 2.4550142969126147
+        },
+        "12": {
+          "p": 0.7553354707888488,
+          "fairOdds": 1.3239150532089154
+        },
+        "HOME_DNB": {
+          "winP": 0.5926703965603852,
+          "pushP": 0.24466452921115123,
+          "lossP": 0.16266507422846352,
+          "conditionalP": 0.7846452595975915,
+          "fairOdds": 1.2744612775878543
+        },
+        "AWAY_DNB": {
+          "winP": 0.16266507422846352,
+          "pushP": 0.24466452921115123,
+          "lossP": 0.5926703965603852,
+          "conditionalP": 0.21535474040240848,
+          "fairOdds": 4.643501220968787
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1906.1223283727056,
+          "recentN": 8,
+          "goalsForMean": 1.75,
+          "goalsAgainstMean": 0.75,
+          "pointsShare": 0.625,
+          "recentOpponentEloMean": 1803.018801713572,
+          "daysSinceMatch": 15
+        },
+        "away": {
+          "elo": 1807.84445791029,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 1.25,
+          "pointsShare": 0.5833333333333334,
+          "recentOpponentEloMean": 1828.3060636370653,
+          "daysSinceMatch": 14
+        },
+        "eloDiffWithHomeAdvantage": 163.27787046241565
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Wankdorf Stadium",
+          "city": "Bern",
+          "country": "Switzerland"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.5926703965603852,
+          "D": 0.24466452921115123,
+          "A": 0.16266507422846352
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.4661577576838771,
+          "D": 0.29954770756066124,
+          "A": 0.23429453475546175
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916360",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T18:00:00Z",
+        "leadMinutes": 1096.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916360",
+        "home": "Switzerland",
+        "away": "Austria",
+        "kickoff": "2026-12-01T18:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Wankdorf Stadium",
+          "city": "Bern",
+          "country": "Switzerland"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "17641",
+            "team": "Switzerland",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "18444",
+            "team": "Austria",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "South Africa",
+        "away": "Ecuador",
+        "kickoff": "2026-12-01T19:00:00Z",
+        "competition": "preliminary-phase",
+        "competitionSlug": "preliminary-phase"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.1494544823592953,
+        "D": 0.24616374596012428,
+        "A": 0.6043817716805804
+      },
+      "pick": "A",
+      "pickProbability": 0.6043817716805804,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.39561822831941956,
+          "fairOdds": 2.5276893945154786
+        },
+        "X2": {
+          "p": 0.8505455176407046,
+          "fairOdds": 1.1757160307820578
+        },
+        "12": {
+          "p": 0.7538362540398756,
+          "fairOdds": 1.3265480329990909
+        },
+        "HOME_DNB": {
+          "winP": 0.1494544823592953,
+          "pushP": 0.24616374596012428,
+          "lossP": 0.6043817716805804,
+          "conditionalP": 0.19825854959662048,
+          "fairOdds": 5.043918671021317
+        },
+        "AWAY_DNB": {
+          "winP": 0.6043817716805804,
+          "pushP": 0.24616374596012428,
+          "lossP": 0.1494544823592953,
+          "conditionalP": 0.8017414504033795,
+          "fairOdds": 1.2472848940227186
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1659.2202894492602,
+          "recentN": 8,
+          "goalsForMean": 0.875,
+          "goalsAgainstMean": 0.875,
+          "pointsShare": 0.5,
+          "recentOpponentEloMean": 1665.948479934168,
+          "daysSinceMatch": 14
+        },
+        "away": {
+          "elo": 1858.8223165824863,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 0.75,
+          "pointsShare": 0.5416666666666666,
+          "recentOpponentEloMean": 1729.0082224016992,
+          "daysSinceMatch": 3
+        },
+        "eloDiffWithHomeAdvantage": -134.6020271332261
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_THIRD_COUNTRY_NEUTRAL_OR_DISPLACED",
+        "neutralSite": null,
+        "venue": {
+          "name": "Mohammed VI Football Academy",
+          "city": "Sale",
+          "country": "Morocco"
+        },
+        "venueCountryEvidence": "venue country matches neither national team; nominal home boost removed",
+        "homeAdvantageApplied": false,
+        "homeContextProbability": {
+          "H": 0.22658723401465133,
+          "D": 0.2730445797787919,
+          "A": 0.5003681862065569
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.1494544823592953,
+          "D": 0.24616374596012428,
+          "A": 0.6043817716805804
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401932281",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T19:00:00Z",
+        "leadMinutes": 1156.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401932281",
+        "home": "South Africa",
+        "away": "Ecuador",
+        "kickoff": "2026-12-01T19:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Mohammed VI Football Academy",
+          "city": "Sale",
+          "country": "Morocco"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 14611,
+          "slug": "preliminary-phase"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "21211",
+          "name": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+          "slug": "fifa.wwcq.ply",
+          "abbreviation": "WWCQ - Playoff Tournament"
+        },
+        "rosters": [
+          {
+            "teamId": "13313",
+            "team": "South Africa",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "17637",
+            "team": "Ecuador",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "21211",
+        "name": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+        "slug": "fifa.wwcq.ply",
+        "abbreviation": "WWCQ - Playoff Tournament"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Wales",
+        "away": "Norway",
+        "kickoff": "2026-12-01T19:15:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.21507818040589752,
+        "D": 0.26726834343046346,
+        "A": 0.517653476163639
+      },
+      "pick": "A",
+      "pickProbability": 0.517653476163639,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.482346523836361,
+          "fairOdds": 2.0731983140387595
+        },
+        "X2": {
+          "p": 0.7849218195941025,
+          "fairOdds": 1.2740122328579404
+        },
+        "12": {
+          "p": 0.7327316565695365,
+          "fairOdds": 1.3647561027753952
+        },
+        "HOME_DNB": {
+          "winP": 0.21507818040589752,
+          "pushP": 0.26726834343046346,
+          "lossP": 0.517653476163639,
+          "conditionalP": 0.29352925928277607,
+          "fairOdds": 3.4068153970185104
+        },
+        "AWAY_DNB": {
+          "winP": 0.517653476163639,
+          "pushP": 0.26726834343046346,
+          "lossP": 0.21507818040589752,
+          "conditionalP": 0.7064707407172239,
+          "fairOdds": 1.415486788574965
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1700.850719762638,
+          "recentN": 8,
+          "goalsForMean": 1.875,
+          "goalsAgainstMean": 1.5,
+          "pointsShare": 0.375,
+          "recentOpponentEloMean": 1616.0076550008605,
+          "daysSinceMatch": 14
+        },
+        "away": {
+          "elo": 1912.751357140109,
+          "recentN": 8,
+          "goalsForMean": 2.375,
+          "goalsAgainstMean": 1.75,
+          "pointsShare": 0.75,
+          "recentOpponentEloMean": 1874.445537050519,
+          "daysSinceMatch": 14
+        },
+        "eloDiffWithHomeAdvantage": -146.90063737747096
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Cardiff City Stadium",
+          "city": "Cardiff",
+          "country": "Wales"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.21507818040589752,
+          "D": 0.26726834343046346,
+          "A": 0.517653476163639
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.1407262192560985,
+          "D": 0.23902493782701764,
+          "A": 0.6202488429168839
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916369",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T19:15:00Z",
+        "leadMinutes": 1171.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916369",
+        "home": "Wales",
+        "away": "Norway",
+        "kickoff": "2026-12-01T19:15Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Cardiff City Stadium",
+          "city": "Cardiff",
+          "country": "Wales"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "12634",
+            "team": "Wales",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2762",
+            "team": "Norway",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Scotland",
+        "away": "Sweden",
+        "kickoff": "2026-12-01T19:25:00Z",
+        "competition": "playoff-phase---second-round",
+        "competitionSlug": "playoff-phase---second-round"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.46713371152971783,
+        "D": 0.29043764170938274,
+        "A": 0.24242864676089948
+      },
+      "pick": "H",
+      "pickProbability": 0.46713371152971783,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.7575713532391006,
+          "fairOdds": 1.3200076741608064
+        },
+        "X2": {
+          "p": 0.5328662884702822,
+          "fairOdds": 1.8766433937315399
+        },
+        "12": {
+          "p": 0.7095623582906173,
+          "fairOdds": 1.4093194041592993
+        },
+        "HOME_DNB": {
+          "winP": 0.46713371152971783,
+          "pushP": 0.29043764170938274,
+          "lossP": 0.24242864676089948,
+          "conditionalP": 0.6583406039957839,
+          "fairOdds": 1.5189705661940367
+        },
+        "AWAY_DNB": {
+          "winP": 0.24242864676089948,
+          "pushP": 0.29043764170938274,
+          "lossP": 0.46713371152971783,
+          "conditionalP": 0.3416593960042161,
+          "fairOdds": 2.926891552508803
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1744.2259330665045,
+          "recentN": 8,
+          "goalsForMean": 1.375,
+          "goalsAgainstMean": 1.375,
+          "pointsShare": 0.5,
+          "recentOpponentEloMean": 1756.4029655957443,
+          "daysSinceMatch": 15
+        },
+        "away": {
+          "elo": 1736.953345929356,
+          "recentN": 8,
+          "goalsForMean": 1.75,
+          "goalsAgainstMean": 2.25,
+          "pointsShare": 0.375,
+          "recentOpponentEloMean": 1835.736780755663,
+          "daysSinceMatch": 14
+        },
+        "eloDiffWithHomeAdvantage": 72.27258713714855
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "The SMISA Stadium",
+          "city": "Paisley",
+          "country": "Scotland"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.46713371152971783,
+          "D": 0.29043764170938274,
+          "A": 0.24242864676089948
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.3426806240663323,
+          "D": 0.33164736343935813,
+          "A": 0.32567201249430944
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401916352",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T19:25:00Z",
+        "leadMinutes": 1181.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401916352",
+        "home": "Scotland",
+        "away": "Sweden",
+        "kickoff": "2026-12-01T19:25Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "The SMISA Stadium",
+          "city": "Paisley",
+          "country": "Scotland"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13815,
+          "slug": "playoff-phase---second-round"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "20649",
+          "name": "FIFA Women's World Cup Qualifying - UEFA",
+          "slug": "fifa.wworldq.uefa",
+          "abbreviation": "WWCQ - UEFA"
+        },
+        "rosters": [
+          {
+            "teamId": "12633",
+            "team": "Scotland",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2764",
+            "team": "Sweden",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "20649",
+        "name": "FIFA Women's World Cup Qualifying - UEFA",
+        "slug": "fifa.wworldq.uefa",
+        "abbreviation": "WWCQ - UEFA"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "Canada",
+        "away": "Mexico",
+        "kickoff": "2026-12-01T22:00:00Z",
+        "competition": "semifinals",
+        "competitionSlug": "semifinals"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.24275836306488321,
+        "D": 0.3035156831788481,
+        "A": 0.45372595375626856
+      },
+      "pick": "A",
+      "pickProbability": 0.45372595375626856,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.5462740462437313,
+          "fairOdds": 1.8305830322274355
+        },
+        "X2": {
+          "p": 0.7572416369351167,
+          "fairOdds": 1.3205824286781576
+        },
+        "12": {
+          "p": 0.6964843168211517,
+          "fairOdds": 1.4357825091656546
+        },
+        "HOME_DNB": {
+          "winP": 0.24275836306488321,
+          "pushP": 0.3035156831788481,
+          "lossP": 0.45372595375626856,
+          "conditionalP": 0.348548211642245,
+          "fairOdds": 2.8690435543717974
+        },
+        "AWAY_DNB": {
+          "winP": 0.45372595375626856,
+          "pushP": 0.3035156831788481,
+          "lossP": 0.24275836306488321,
+          "conditionalP": 0.6514517883577551,
+          "fairOdds": 1.5350330106866392
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1815.567307083301,
+          "recentN": 8,
+          "goalsForMean": 2.5,
+          "goalsAgainstMean": 1.125,
+          "pointsShare": 0.6666666666666666,
+          "recentOpponentEloMean": 1707.2920324059542,
+          "daysSinceMatch": 3
+        },
+        "away": {
+          "elo": 1904.9139973363892,
+          "recentN": 8,
+          "goalsForMean": 2.125,
+          "goalsAgainstMean": 1.0,
+          "pointsShare": 0.75,
+          "recentOpponentEloMean": 1753.5754468371108,
+          "daysSinceMatch": 3
+        },
+        "eloDiffWithHomeAdvantage": -24.346690253088127
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_THIRD_COUNTRY_NEUTRAL_OR_DISPLACED",
+        "neutralSite": null,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "venueCountryEvidence": "venue country matches neither national team; nominal home boost removed",
+        "homeAdvantageApplied": false,
+        "homeContextProbability": {
+          "H": 0.34067365325756216,
+          "D": 0.3116222496903117,
+          "A": 0.3477040970521261
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.24275836306488321,
+          "D": 0.3035156831788481,
+          "A": 0.45372595375626856
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401917925",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-01T22:00:00Z",
+        "leadMinutes": 1336.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401917925",
+        "home": "Canada",
+        "away": "Mexico",
+        "kickoff": "2026-12-01T22:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 14138,
+          "slug": "semifinals"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "18969",
+          "name": "Concacaf W Championship",
+          "slug": "concacaf.womens.championship",
+          "abbreviation": "Concacaf W Championship"
+        },
+        "rosters": [
+          {
+            "teamId": "2753",
+            "team": "Canada",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2812",
+            "team": "Mexico",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "18969",
+        "name": "Concacaf W Championship",
+        "slug": "concacaf.womens.championship",
+        "abbreviation": "Concacaf W Championship"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    },
+    {
+      "fixture": {
+        "home": "United States",
+        "away": "Jamaica",
+        "kickoff": "2026-12-02T01:30:00Z",
+        "competition": "semifinals",
+        "competitionSlug": "semifinals"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.6610178969061407,
+        "D": 0.21435478360038882,
+        "A": 0.12462731949347057
+      },
+      "pick": "H",
+      "pickProbability": 0.6610178969061407,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.8753726805065295,
+          "fairOdds": 1.1423705837168183
+        },
+        "X2": {
+          "p": 0.3389821030938594,
+          "fairOdds": 2.9500082478487486
+        },
+        "12": {
+          "p": 0.7856452163996113,
+          "fairOdds": 1.2728391634365392
+        },
+        "HOME_DNB": {
+          "winP": 0.6610178969061407,
+          "pushP": 0.21435478360038882,
+          "lossP": 0.12462731949347057,
+          "conditionalP": 0.8413694669145926,
+          "fairOdds": 1.1885384950646303
+        },
+        "AWAY_DNB": {
+          "winP": 0.12462731949347057,
+          "pushP": 0.21435478360038882,
+          "lossP": 0.6610178969061407,
+          "conditionalP": 0.15863053308540737,
+          "fairOdds": 6.303956625182591
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1822.204312704313,
+          "recentN": 8,
+          "goalsForMean": 3.375,
+          "goalsAgainstMean": 1.0,
+          "pointsShare": 0.75,
+          "recentOpponentEloMean": 1726.3870752387497,
+          "daysSinceMatch": 4
+        },
+        "away": {
+          "elo": 1670.2824448337128,
+          "recentN": 8,
+          "goalsForMean": 1.125,
+          "goalsAgainstMean": 1.0,
+          "pointsShare": 0.5,
+          "recentOpponentEloMean": 1691.98258932029,
+          "daysSinceMatch": 4
+        },
+        "eloDiffWithHomeAdvantage": 216.92186787060018
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "RESOLVED_WOMENS_COMPETITION"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.6610178969061407,
+          "D": 0.21435478360038882,
+          "A": 0.12462731949347057
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.5405307375362274,
+          "D": 0.27284479001160633,
+          "A": 0.1866244724521662
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401917924",
+      "capture": {
+        "capturedAt": "2026-11-30T23:43:15.370354Z",
+        "kickoffUtc": "2026-12-02T01:30:00Z",
+        "leadMinutes": 1546.7438274333333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401917924",
+        "home": "United States",
+        "away": "Jamaica",
+        "kickoff": "2026-12-02T01:30Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 14138,
+          "slug": "semifinals"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "18969",
+          "name": "Concacaf W Championship",
+          "slug": "concacaf.womens.championship",
+          "abbreviation": "Concacaf W Championship"
+        },
+        "rosters": [
+          {
+            "teamId": "2765",
+            "team": "United States",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2893",
+            "team": "Jamaica",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "18969",
+        "name": "Concacaf W Championship",
+        "slug": "concacaf.womens.championship",
+        "abbreviation": "Concacaf W Championship"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false
+    }
+  ],
+  "postKickoffResearchRows": [],
+  "timingUnresolvedRows": []
+}
