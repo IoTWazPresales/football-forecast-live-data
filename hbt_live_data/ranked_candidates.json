@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-11-30",
+  "targetDate": "2026-12-01",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,29 +22,32 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 38,
-    "classifiedRows": 38,
-    "FALLBACK": 2,
+    "fixturesDiscovered": 93,
+    "classifiedRows": 93,
+    "FALLBACK": 1,
     "FULL_MODEL": 0,
-    "INSUFFICIENT_DATA": 3,
+    "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 33,
-    "forecastRowsAvailable": 2,
-    "forecastRowsMatched": 2,
+    "UNSUPPORTED_COMPETITION": 92,
+    "forecastRowsAvailable": 1,
+    "forecastRowsMatched": 1,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
-      "2026-27-portuguese-primeira-liga",
-      "2026-27-russian-premier-league",
-      "2026-eliteserien",
-      "2026-ncaa-division-i-men",
-      "2026-ncaa-division-i-women",
+      "2026-27-scottish-championship",
+      "2026-bolivian-liga-profesional",
       "2026-womens-international-friendly",
-      "Ekstraklasa",
-      "final-stage",
+      "league-stage",
+      "playoff-phase---second-round",
+      "playoffs---semifinals",
+      "preliminary-phase",
       "regular-season",
-      "round-of-32"
+      "round-of-16",
+      "round-of-32",
+      "second-preliminary-round",
+      "second-round",
+      "semifinals"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
     "previousProspectiveCoverageRegressions": [],
@@ -56,16 +59,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 2,
+    "rankEligibleFixtures": 1,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 2,
+    "fallbackRankEligible": 1,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-11-30T21:21:23Z",
+    "generatedAt": "2026-12-01T10:01:38Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -109,67 +112,23 @@
   "rankings": {
     "highestRawDeployedPickProbability": [
       {
-        "competition": "2026-27-turkish-super-lig",
-        "kickoff": "2026-11-30T18:00:00Z",
-        "home": "Besiktas",
-        "away": "Galatasaray",
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-01T20:00:00Z",
+        "home": "Coventry City",
+        "away": "Ipswich Town",
         "support": "FALLBACK",
         "predictionMode": "L0 FALLBACK",
-        "pick": "Besiktas",
-        "pickProbability": 0.5875796518272207,
+        "pick": "Coventry City",
+        "pickProbability": 0.410190613725821,
         "probabilityOutput": [
-          0.5875796518272207,
-          0.2321756373523234,
-          0.18024471082045598
-        ],
-        "tier": "B",
-        "rawTier": "B",
-        "quality": 0.6233834582513893,
-        "forecastCoverage": "stale-ish 2546d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-11-30T21:21:22.428Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-turkish-super-lig",
-        "kickoff": "2026-11-30T16:00:00Z",
-        "home": "Goztepe",
-        "away": "Trabzonspor",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Trabzonspor",
-        "pickProbability": 0.36760027496932585,
-        "probabilityOutput": [
-          0.3529100155251716,
-          0.2794897095055025,
-          0.36760027496932585
+          0.410190613725821,
+          0.2859377047033706,
+          0.30387168157080846
         ],
         "tier": "Avoid",
         "rawTier": "Avoid",
-        "quality": 0.7157649738368415,
-        "forecastCoverage": "stale-ish 394d",
+        "quality": 0.5319416704729251,
+        "forecastCoverage": "good",
         "coveragePack": null,
         "fusionEligible": false,
         "xiState": null,
@@ -179,7 +138,7 @@
         "validatedEventFamilies": [],
         "predictionSource": {
           "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-11-30T21:21:22.428Z",
+          "sourceExportedAt": "2026-12-01T10:01:37.600Z",
           "sourceLabVersion": "HBT-1.1.2L-R1",
           "prospectiveForTargetDate": true,
           "generalFutureLiveFeed": false
@@ -200,67 +159,23 @@
     "strongestFullModelConfidence": [],
     "fallbackOnly": [
       {
-        "competition": "2026-27-turkish-super-lig",
-        "kickoff": "2026-11-30T18:00:00Z",
-        "home": "Besiktas",
-        "away": "Galatasaray",
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-01T20:00:00Z",
+        "home": "Coventry City",
+        "away": "Ipswich Town",
         "support": "FALLBACK",
         "predictionMode": "L0 FALLBACK",
-        "pick": "Besiktas",
-        "pickProbability": 0.5875796518272207,
+        "pick": "Coventry City",
+        "pickProbability": 0.410190613725821,
         "probabilityOutput": [
-          0.5875796518272207,
-          0.2321756373523234,
-          0.18024471082045598
-        ],
-        "tier": "B",
-        "rawTier": "B",
-        "quality": 0.6233834582513893,
-        "forecastCoverage": "stale-ish 2546d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-11-30T21:21:22.428Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-turkish-super-lig",
-        "kickoff": "2026-11-30T16:00:00Z",
-        "home": "Goztepe",
-        "away": "Trabzonspor",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Trabzonspor",
-        "pickProbability": 0.36760027496932585,
-        "probabilityOutput": [
-          0.3529100155251716,
-          0.2794897095055025,
-          0.36760027496932585
+          0.410190613725821,
+          0.2859377047033706,
+          0.30387168157080846
         ],
         "tier": "Avoid",
         "rawTier": "Avoid",
-        "quality": 0.7157649738368415,
-        "forecastCoverage": "stale-ish 394d",
+        "quality": 0.5319416704729251,
+        "forecastCoverage": "good",
         "coveragePack": null,
         "fusionEligible": false,
         "xiState": null,
@@ -270,7 +185,7 @@
         "validatedEventFamilies": [],
         "predictionSource": {
           "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-11-30T21:21:22.428Z",
+          "sourceExportedAt": "2026-12-01T10:01:37.600Z",
           "sourceLabVersion": "HBT-1.1.2L-R1",
           "prospectiveForTargetDate": true,
           "generalFutureLiveFeed": false
@@ -304,10 +219,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 36,
+      "count": 92,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 33,
-        "INSUFFICIENT_DATA": 3
+        "UNSUPPORTED_COMPETITION": 92
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
