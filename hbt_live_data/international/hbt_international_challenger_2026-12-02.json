@@ -1,0 +1,1303 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-CHALLENGER-1",
+  "version": "HBT-1.4-INTERNATIONAL-CHALLENGER-1",
+  "generatedAt": "2026-12-02T10:59:18Z",
+  "targetDate": "2026-12-02",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "pointInTimeCausality": true,
+    "missingIsZero": false,
+    "unsupportedRelabelledAsSupportedWithoutEvidence": false,
+    "automaticPromotion": false,
+    "automaticFunding": false,
+    "cleanProspectiveConfirmationRequired": true
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "recentSupplement": {
+    "attemptedDays": 45,
+    "loadedDays": 45,
+    "failedDays": 0,
+    "addedMatches": 189,
+    "from": "2026-10-18",
+    "through": "2026-12-01"
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2026-12-02"
+    ],
+    "selectedParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8842945020773297,
+      "brier": 0.5206899405328139,
+      "accuracy": 0.6026258205689278,
+      "topPickECE": 0.01644032866381879
+    },
+    "holdout": {
+      "n": 1641,
+      "logLoss": 0.8449431091027927,
+      "brier": 0.49478273862278266,
+      "accuracy": 0.6160877513711152,
+      "topPickECE": 0.026720563729231043
+    },
+    "holdoutBaseline": {
+      "n": 1641,
+      "logLoss": 1.0455389850904226,
+      "brier": 0.6303323350231872,
+      "accuracy": 0.4826325411334552,
+      "topPickECE": 0.0005926298252419415
+    },
+    "competitiveHoldout": {
+      "n": 1172,
+      "logLoss": 0.8304039073352227,
+      "brier": 0.4848361985340956,
+      "accuracy": 0.6279863481228669,
+      "topPickECE": 0.034039962896647145
+    },
+    "friendlyHoldout": {
+      "n": 469,
+      "logLoss": 0.8812756133066083,
+      "brier": 0.5196384848572009,
+      "accuracy": 0.5863539445628998,
+      "topPickECE": 0.02180709162946477
+    },
+    "beatsFixedHistoricalBaseRateOnLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation plus broader HBT-1.4 interaction/ablation validation"
+  },
+  "domainSummary": {
+    "CLUB_CUP": 31,
+    "CLUB_LEAGUE_OR_UNRESOLVED": 41,
+    "NATIONAL_COMPETITIVE": 2,
+    "NATIONAL_WOMEN": 5
+  },
+  "domainRows": [
+    {
+      "fixture": {
+        "home": "Bhutan",
+        "away": "Indonesia",
+        "kickoff": "2026-12-02T08:30:00Z",
+        "competition": "2026-womens-international-friendly",
+        "competitionSlug": "2026-womens-international-friendly"
+      },
+      "domain": "NATIONAL_WOMEN",
+      "seniorMens": false,
+      "reason": "women namespace",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Australia",
+        "away": "Colombia",
+        "kickoff": "2026-12-02T08:35:00Z",
+        "competition": "2026-womens-international-friendly",
+        "competitionSlug": "2026-womens-international-friendly"
+      },
+      "domain": "NATIONAL_WOMEN",
+      "seniorMens": false,
+      "reason": "women namespace",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "FC Seoul",
+        "away": "Melbourne Victory",
+        "kickoff": "2026-12-02T10:00:00Z",
+        "competition": "group-stage",
+        "competitionSlug": "group-stage"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "The Cong-Viettel FC",
+        "away": "Persib Bandung",
+        "kickoff": "2026-12-02T10:00:00Z",
+        "competition": "group-stage",
+        "competitionSlug": "group-stage"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Jeonbuk Hyundai Motors",
+        "away": "Gamba Osaka",
+        "kickoff": "2026-12-02T10:00:00Z",
+        "competition": "league-stage",
+        "competitionSlug": "league-stage"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Azerbaijan",
+        "away": "Saudi Arabia",
+        "kickoff": "2026-12-02T11:00:00Z",
+        "competition": "2026-womens-international-friendly",
+        "competitionSlug": "2026-womens-international-friendly"
+      },
+      "domain": "NATIONAL_WOMEN",
+      "seniorMens": false,
+      "reason": "women namespace",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Montenegro",
+        "away": "Moldova",
+        "kickoff": "2026-12-02T12:00:00Z",
+        "competition": "2026-womens-international-friendly",
+        "competitionSlug": "2026-womens-international-friendly"
+      },
+      "domain": "NATIONAL_WOMEN",
+      "seniorMens": false,
+      "reason": "women namespace",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Port FC",
+        "away": "Kashima Antlers",
+        "kickoff": "2026-12-02T12:15:00Z",
+        "competition": "league-stage",
+        "competitionSlug": "league-stage"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Kosovo",
+        "away": "Israel",
+        "kickoff": "2026-12-02T13:00:00Z",
+        "competition": "2026-womens-international-friendly",
+        "competitionSlug": "2026-womens-international-friendly"
+      },
+      "domain": "NATIONAL_WOMEN",
+      "seniorMens": false,
+      "reason": "women namespace",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Bayer Leverkusen",
+        "away": "RB Leipzig",
+        "kickoff": "2026-12-02T17:00:00Z",
+        "competition": "round-of-16",
+        "competitionSlug": "round-of-16"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Kaiserslautern",
+        "away": "SC Freiburg",
+        "kickoff": "2026-12-02T17:00:00Z",
+        "competition": "round-of-16",
+        "competitionSlug": "round-of-16"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Ceuta",
+        "away": "Cádiz",
+        "kickoff": "2026-12-02T17:30:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Heerenveen",
+        "away": "De Treffers",
+        "kickoff": "2026-12-02T17:45:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Real Sociedad",
+        "away": "Real Madrid",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "competition": "LaLiga",
+        "competitionSlug": "es.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "El Salvador",
+        "away": "Costa Rica",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "competition": "play-in",
+        "competitionSlug": "play-in"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "seniorMens": true,
+      "reason": "both teams resolve to senior national-team history",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Portugalete",
+        "away": "Deportivo",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Sant Andreu",
+        "away": "Eibar",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Always Ready",
+        "away": "Blooming",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "2026-bolivian-liga-profesional",
+        "competitionSlug": "2026-bolivian-liga-profesional"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Almería",
+        "away": "Granada",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "CD Sabadell",
+        "away": "Sporting Gijón",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Cultural Leonesa",
+        "away": "Castellón",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Eldense",
+        "away": "Tenerife",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "FC Eindhoven",
+        "away": "Quick Boys",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Mirandés",
+        "away": "Leganés",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Zamora CF",
+        "away": "Real Valladolid",
+        "kickoff": "2026-12-02T19:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Hull City",
+        "away": "Nottingham Forest",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Liverpool",
+        "away": "Sunderland",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Manchester City",
+        "away": "Leeds United",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Dundee",
+        "away": "Celtic",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "Scottish Premiership",
+        "competitionSlug": "sco.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "NOT_YET_READY"
+    },
+    {
+      "fixture": {
+        "home": "Falkirk",
+        "away": "Motherwell",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "Scottish Premiership",
+        "competitionSlug": "sco.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "NOT_YET_READY"
+    },
+    {
+      "fixture": {
+        "home": "Heart of Midlothian",
+        "away": "Aberdeen",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "Scottish Premiership",
+        "competitionSlug": "sco.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "NOT_YET_READY"
+    },
+    {
+      "fixture": {
+        "home": "Kilmarnock",
+        "away": "Hibernian",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "Scottish Premiership",
+        "competitionSlug": "sco.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "NOT_YET_READY"
+    },
+    {
+      "fixture": {
+        "home": "Rangers",
+        "away": "Dundee United",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "Scottish Premiership",
+        "competitionSlug": "sco.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "NOT_YET_READY"
+    },
+    {
+      "fixture": {
+        "home": "St Johnstone",
+        "away": "St Mirren",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "Scottish Premiership",
+        "competitionSlug": "sco.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "NOT_YET_READY"
+    },
+    {
+      "fixture": {
+        "home": "Eintracht Frankfurt",
+        "away": "Borussia Dortmund",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "round-of-16",
+        "competitionSlug": "round-of-16"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "VfL Bochum",
+        "away": "FC Augsburg",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "competition": "round-of-16",
+        "competitionSlug": "round-of-16"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Como",
+        "away": "Cremonese",
+        "kickoff": "2026-12-02T20:00:00Z",
+        "competition": "round-of-16",
+        "competitionSlug": "round-of-16"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Arosa",
+        "away": "Celta Vigo",
+        "kickoff": "2026-12-02T20:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Fortuna Sittard",
+        "away": "FC Twente",
+        "kickoff": "2026-12-02T20:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Rayo Majadahonda",
+        "away": "Mallorca",
+        "kickoff": "2026-12-02T20:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Sestao",
+        "away": "Villarreal",
+        "kickoff": "2026-12-02T20:00:00Z",
+        "competition": "second-round",
+        "competitionSlug": "second-round"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "AFC Bournemouth",
+        "away": "Brighton & Hove Albion",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Aston Villa",
+        "away": "Everton",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Brentford",
+        "away": "Arsenal",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Newcastle United",
+        "away": "Manchester United",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "competition": "Premier League",
+        "competitionSlug": "en.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "FALLBACK"
+    },
+    {
+      "fixture": {
+        "home": "Barcelona",
+        "away": "Atlético Madrid",
+        "kickoff": "2026-12-02T20:30:00Z",
+        "competition": "LaLiga",
+        "competitionSlug": "es.1"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "INSUFFICIENT_DATA"
+    },
+    {
+      "fixture": {
+        "home": "Panama",
+        "away": "Haiti",
+        "kickoff": "2026-12-02T21:30:00Z",
+        "competition": "play-in",
+        "competitionSlug": "play-in"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "seniorMens": true,
+      "reason": "both teams resolve to senior national-team history",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "O'Higgins",
+        "away": "Colo Colo",
+        "kickoff": "2026-12-02T22:00:00Z",
+        "competition": "semifinals",
+        "competitionSlug": "semifinals"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Deportivo Recoleta",
+        "away": "Sportivo Luqueño",
+        "kickoff": "2026-12-02T22:00:00Z",
+        "competition": "torneo-clausura-2026",
+        "competitionSlug": "torneo-clausura-2026"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "The Strongest",
+        "away": "Nacional Potosí",
+        "kickoff": "2026-12-02T22:30:00Z",
+        "competition": "2026-bolivian-liga-profesional",
+        "competitionSlug": "2026-bolivian-liga-profesional"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Boca Juniors",
+        "away": "Platense",
+        "kickoff": "2026-12-02T23:00:00Z",
+        "competition": "final",
+        "competitionSlug": "final"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Colón (Santa Fe)",
+        "away": "Tristán Suárez",
+        "kickoff": "2026-12-02T23:00:00Z",
+        "competition": "torneo-reducido---semifinals",
+        "competitionSlug": "torneo-reducido---semifinals"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Deportivo Madryn",
+        "away": "Atlanta",
+        "kickoff": "2026-12-02T23:00:00Z",
+        "competition": "torneo-reducido---semifinals",
+        "competitionSlug": "torneo-reducido---semifinals"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Once Caldas",
+        "away": "Independiente Medellín",
+        "kickoff": "2026-12-02T23:20:00Z",
+        "competition": "playoffs---semifinals",
+        "competitionSlug": "playoffs---semifinals"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "New England Revolution",
+        "away": "Philadelphia Union",
+        "kickoff": "2026-12-03T00:00:00Z",
+        "competition": "eastern-conference-playoffs---round-one",
+        "competitionSlug": "eastern-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Oriente Petrolero",
+        "away": "Bolívar",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-bolivian-liga-profesional",
+        "competitionSlug": "2026-bolivian-liga-profesional"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Athletico-PR",
+        "away": "São Paulo",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Bahia",
+        "away": "Atlético-MG",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Cruzeiro",
+        "away": "Internacional",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Flamengo",
+        "away": "Chapecoense",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Grêmio",
+        "away": "Mirassol",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Palmeiras",
+        "away": "Coritiba",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Red Bull Bragantino",
+        "away": "Fluminense",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Remo",
+        "away": "Corinthians",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Santos",
+        "away": "Botafogo",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Vasco da Gama",
+        "away": "Vitória",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "2026-brasileiro-serie-a",
+        "competitionSlug": "2026-brasileiro-serie-a"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Inter Miami CF",
+        "away": "Columbus Crew",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "competition": "eastern-conference-playoffs---round-one",
+        "competitionSlug": "eastern-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Chicago Fire FC",
+        "away": "Charlotte FC",
+        "kickoff": "2026-12-03T01:00:00Z",
+        "competition": "eastern-conference-playoffs---round-one",
+        "competitionSlug": "eastern-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Nashville SC",
+        "away": "FC Cincinnati",
+        "kickoff": "2026-12-03T01:00:00Z",
+        "competition": "eastern-conference-playoffs---round-one",
+        "competitionSlug": "eastern-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Cartaginés",
+        "away": "Alajuelense",
+        "kickoff": "2026-12-03T01:00:00Z",
+        "competition": "finals",
+        "competitionSlug": "finals"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "UPNFM",
+        "away": "FC Motagua",
+        "kickoff": "2026-12-03T01:00:00Z",
+        "competition": "torneo-apertura-2026",
+        "competitionSlug": "torneo-apertura-2026"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "FC Dallas",
+        "away": "Portland Timbers",
+        "kickoff": "2026-12-03T01:00:00Z",
+        "competition": "western-conference-playoffs---round-one",
+        "competitionSlug": "western-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Atlético Nacional",
+        "away": "Independiente Santa Fe",
+        "kickoff": "2026-12-03T01:30:00Z",
+        "competition": "playoffs---semifinals",
+        "competitionSlug": "playoffs---semifinals"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "St. Louis CITY SC",
+        "away": "LAFC",
+        "kickoff": "2026-12-03T01:30:00Z",
+        "competition": "western-conference-playoffs---round-one",
+        "competitionSlug": "western-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "CD Guastatoya",
+        "away": "Xelajú MC",
+        "kickoff": "2026-12-03T02:00:00Z",
+        "competition": "apertura---semifinal-qualifiers",
+        "competitionSlug": "apertura---semifinal-qualifiers"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Toluca",
+        "away": "Cruz Azul",
+        "kickoff": "2026-12-03T02:00:00Z",
+        "competition": "apertura---semifinals",
+        "competitionSlug": "apertura---semifinals"
+      },
+      "domain": "CLUB_LEAGUE_OR_UNRESOLVED",
+      "seniorMens": false,
+      "reason": "not both senior national teams",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "Vancouver Whitecaps",
+        "away": "Real Salt Lake",
+        "kickoff": "2026-12-03T02:00:00Z",
+        "competition": "western-conference-playoffs---round-one",
+        "competitionSlug": "western-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    },
+    {
+      "fixture": {
+        "home": "San Jose Earthquakes",
+        "away": "Houston Dynamo FC",
+        "kickoff": "2026-12-03T03:00:00Z",
+        "competition": "western-conference-playoffs---round-one",
+        "competitionSlug": "western-conference-playoffs---round-one"
+      },
+      "domain": "CLUB_CUP",
+      "seniorMens": false,
+      "reason": "club/non-national cup or knockout context",
+      "scannerSupportLevel": "UNSUPPORTED_COMPETITION"
+    }
+  ],
+  "internationalCandidates": [
+    {
+      "fixture": {
+        "home": "El Salvador",
+        "away": "Costa Rica",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "competition": "play-in",
+        "competitionSlug": "play-in"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.22659781499233095,
+        "D": 0.2730497136371912,
+        "A": 0.5003524713704779
+      },
+      "pick": "A",
+      "pickProbability": 0.5003524713704779,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.49964752862952216,
+          "fairOdds": 2.001410880071576
+        },
+        "X2": {
+          "p": 0.7734021850076691,
+          "fairOdds": 1.2929883305024332
+        },
+        "12": {
+          "p": 0.7269502863628088,
+          "fairOdds": 1.375609885241749
+        },
+        "HOME_DNB": {
+          "winP": 0.22659781499233095,
+          "pushP": 0.2730497136371912,
+          "lossP": 0.5003524713704779,
+          "conditionalP": 0.31171019427763147,
+          "fairOdds": 3.2081081028403204
+        },
+        "AWAY_DNB": {
+          "winP": 0.5003524713704779,
+          "pushP": 0.2730497136371912,
+          "lossP": 0.22659781499233095,
+          "conditionalP": 0.6882898057223686,
+          "fairOdds": 1.4528763780693914
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1501.9217065811893,
+          "recentN": 8,
+          "goalsForMean": 0.375,
+          "goalsAgainstMean": 2.375,
+          "pointsShare": 0.20833333333333334,
+          "recentOpponentEloMean": 1656.489792776077,
+          "daysSinceMatch": 5
+        },
+        "away": {
+          "elo": 1701.5125761292002,
+          "recentN": 8,
+          "goalsForMean": 0.375,
+          "goalsAgainstMean": 3.125,
+          "pointsShare": 0.08333333333333333,
+          "recentOpponentEloMean": 1853.005764093385,
+          "daysSinceMatch": 5
+        },
+        "eloDiffWithHomeAdvantage": -134.59086954801091
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger requires clean prospective confirmation before promotion"
+      }
+    },
+    {
+      "fixture": {
+        "home": "Panama",
+        "away": "Haiti",
+        "kickoff": "2026-12-02T21:30:00Z",
+        "competition": "play-in",
+        "competitionSlug": "play-in"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.5977676330462722,
+        "D": 0.24253054010500336,
+        "A": 0.15970182684872442
+      },
+      "pick": "H",
+      "pickProbability": 0.5977676330462722,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.8402981731512755,
+          "fairOdds": 1.1900537594290044
+        },
+        "X2": {
+          "p": 0.40223236695372777,
+          "fairOdds": 2.486125140981105
+        },
+        "12": {
+          "p": 0.7574694598949967,
+          "fairOdds": 1.320185239070396
+        },
+        "HOME_DNB": {
+          "winP": 0.5977676330462722,
+          "pushP": 0.24253054010500336,
+          "lossP": 0.15970182684872442,
+          "conditionalP": 0.7891640055417377,
+          "fairOdds": 1.2671637238618476
+        },
+        "AWAY_DNB": {
+          "winP": 0.15970182684872442,
+          "pushP": 0.24253054010500336,
+          "lossP": 0.5977676330462722,
+          "conditionalP": 0.21083599445826223,
+          "fairOdds": 4.743023137816077
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1719.0082726872947,
+          "recentN": 8,
+          "goalsForMean": 0.875,
+          "goalsAgainstMean": 1.375,
+          "pointsShare": 0.3333333333333333,
+          "recentOpponentEloMean": 1690.901301736621,
+          "daysSinceMatch": 4
+        },
+        "away": {
+          "elo": 1616.8806140406514,
+          "recentN": 8,
+          "goalsForMean": 1.125,
+          "goalsAgainstMean": 2.75,
+          "pointsShare": 0.125,
+          "recentOpponentEloMean": 1828.5078423499708,
+          "daysSinceMatch": 4
+        },
+        "eloDiffWithHomeAdvantage": 167.12765864664334
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger requires clean prospective confirmation before promotion"
+      }
+    }
+  ],
+  "summary": {
+    "discoveredFixtures": 79,
+    "seniorMensInternationalCandidates": 2,
+    "pricedOrFunded": 0,
+    "r0Shadow": 2
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-INTELLIGENCE-3",
+  "version": "HBT-1.4-INTERNATIONAL-INTELLIGENCE-3-RECENT-INTERACTION",
+  "generatedAt": "2026-12-02T10:59:32Z",
+  "targetDate": "2026-12-02",
+  "source": "hbt_international_prospective_2026-12-02.json",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "missingIsZero": false,
+    "missingContributionNeutral": true,
+    "automaticPromotion": false,
+    "automaticFunding": false
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "recentSupplement": {
+    "attemptedDays": 45,
+    "loadedDays": 45,
+    "failedDays": 0,
+    "addedMatches": 189,
+    "from": "2026-10-18",
+    "through": "2026-12-01"
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2026-12-02"
+    ],
+    "baseParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selectedRecentWeights": {
+      "pointsShare": -0.2,
+      "goalDifference": 0.1,
+      "opponentStrength": 0.15,
+      "rest": 0.05
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8803430424395654,
+      "brier": 0.5182725494244027,
+      "accuracy": 0.600875273522976,
+      "topPickECE": 0.022516177614832395
+    },
+    "holdout": {
+      "n": 1641,
+      "logLoss": 0.8375618327866569,
+      "brier": 0.4908709631083398,
+      "accuracy": 0.6185252894576477,
+      "topPickECE": 0.01445856091118497
+    },
+    "structuralOnlyHoldout": {
+      "n": 1641,
+      "logLoss": 0.8449431091027927,
+      "brier": 0.49478273862278266,
+      "accuracy": 0.6160877513711152,
+      "topPickECE": 0.026720563729231043
+    },
+    "improvesHoldoutLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation and broader HBT-1.4 interaction/ablation validation"
+  },
+  "summary": {
+    "prospectiveRows": 2,
+    "recentInteractionApplied": 2,
+    "fundedRows": 0
+  },
+  "prospectiveCandidates": [
+    {
+      "fixture": {
+        "home": "El Salvador",
+        "away": "Costa Rica",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "competition": "play-in",
+        "competitionSlug": "play-in"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_PLUS_RECENT_CHALLENGER_V3",
+      "probs": {
+        "H": 0.14437607566728927,
+        "D": 0.24349397402155573,
+        "A": 0.612129950311155
+      },
+      "pick": "A",
+      "pickProbability": 0.612129950311155,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.387870049688845,
+          "fairOdds": 2.5781830816847413
+        },
+        "X2": {
+          "p": 0.8556239243327107,
+          "fairOdds": 1.1687377731751554
+        },
+        "12": {
+          "p": 0.7565060259784443,
+          "fairOdds": 1.3218665359692636
+        },
+        "HOME_DNB": {
+          "winP": 0.14437607566728927,
+          "pushP": 0.24349397402155573,
+          "lossP": 0.612129950311155,
+          "conditionalP": 0.19084590301915597,
+          "fairOdds": 5.239829538806636
+        },
+        "AWAY_DNB": {
+          "winP": 0.612129950311155,
+          "pushP": 0.24349397402155573,
+          "lossP": 0.14437607566728927,
+          "conditionalP": 0.8091540969808441,
+          "fairOdds": 1.2358585388509429
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1501.9217065811893,
+          "recentN": 8,
+          "goalsForMean": 0.375,
+          "goalsAgainstMean": 2.375,
+          "pointsShare": 0.20833333333333334,
+          "recentOpponentEloMean": 1656.489792776077,
+          "daysSinceMatch": 5
+        },
+        "away": {
+          "elo": 1701.5125761292002,
+          "recentN": 8,
+          "goalsForMean": 0.375,
+          "goalsAgainstMean": 3.125,
+          "pointsShare": 0.08333333333333333,
+          "recentOpponentEloMean": 1853.005764093385,
+          "daysSinceMatch": 5
+        },
+        "eloDiffWithHomeAdvantage": -134.59086954801091
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true,
+        "recentPerformanceInteractionTested": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger remains unpromoted; recent interaction is research-only"
+      },
+      "venueContext": {
+        "status": "VERIFIED_THIRD_COUNTRY_NEUTRAL_OR_DISPLACED",
+        "neutralSite": null,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "venueCountryEvidence": "venue country matches neither national team; nominal home boost removed",
+        "homeAdvantageApplied": false,
+        "homeContextProbability": {
+          "H": 0.22659781499233095,
+          "D": 0.2730497136371912,
+          "A": 0.5003524713704779
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.14946256359551868,
+          "D": 0.24617018965864643,
+          "A": 0.6043672467458349
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401917875",
+      "capture": {
+        "capturedAt": "2026-12-02T10:59:18.454843Z",
+        "kickoffUtc": "2026-12-02T18:00:00Z",
+        "leadMinutes": 420.6924192833333,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401917875",
+        "home": "El Salvador",
+        "away": "Costa Rica",
+        "kickoff": "2026-12-02T18:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 14137,
+          "slug": "play-in"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "18969",
+          "name": "Concacaf W Championship",
+          "slug": "concacaf.womens.championship",
+          "abbreviation": "Concacaf W Championship"
+        },
+        "rosters": [
+          {
+            "teamId": "21476",
+            "team": "El Salvador",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2894",
+            "team": "Costa Rica",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "18969",
+        "name": "Concacaf W Championship",
+        "slug": "concacaf.womens.championship",
+        "abbreviation": "Concacaf W Championship"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false,
+      "recentPerformanceInteraction": {
+        "selectedWeights": [
+          -0.2,
+          0.1,
+          0.15,
+          0.05
+        ],
+        "explanation": {
+          "pointsShareDiff": 0.125,
+          "recentGoalDiffDiff": 0.75,
+          "recentOpponentStrengthDiff": -0.49128992829327045,
+          "restDiffScaled": 0.0,
+          "availability": {
+            "pointsShare": true,
+            "goalsForMean": true,
+            "goalsAgainstMean": true,
+            "recentOpponentEloMean": true,
+            "daysSinceMatch": true
+          },
+          "weights": {
+            "pointsShare": -0.2,
+            "goalDifference": 0.1,
+            "opponentStrength": 0.15,
+            "rest": 0.05
+          },
+          "contributions": [
+            -0.025,
+            0.07500000000000001,
+            -0.07369348924399056,
+            0.0
+          ],
+          "totalLogitAdjustment": -0.023693489243990555
+        },
+        "validatedHoldoutImprovement": true,
+        "predictiveInfluenceAllowedInResearchChallenger": true
+      },
+      "baseStructuralProbabilityBeforeRecentInteraction": {
+        "H": 0.14946256359551868,
+        "D": 0.24617018965864643,
+        "A": 0.6043672467458349
+      }
+    },
+    {
+      "fixture": {
+        "home": "Panama",
+        "away": "Haiti",
+        "kickoff": "2026-12-02T21:30:00Z",
+        "competition": "play-in",
+        "competitionSlug": "play-in"
+      },
+      "domain": "NATIONAL_COMPETITIVE",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_PLUS_RECENT_CHALLENGER_V3",
+      "probs": {
+        "H": 0.4783985566251768,
+        "D": 0.29637894081943206,
+        "A": 0.22522250255539109
+      },
+      "pick": "H",
+      "pickProbability": 0.4783985566251768,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.7747774974446089,
+          "fairOdds": 1.2906931387375418
+        },
+        "X2": {
+          "p": 0.5216014433748232,
+          "fairOdds": 1.917172608898245
+        },
+        "12": {
+          "p": 0.7036210591805678,
+          "fairOdds": 1.4212195427530168
+        },
+        "HOME_DNB": {
+          "winP": 0.4783985566251768,
+          "pushP": 0.29637894081943206,
+          "lossP": 0.22522250255539109,
+          "conditionalP": 0.679909377900537,
+          "fairOdds": 1.4707842434647058
+        },
+        "AWAY_DNB": {
+          "winP": 0.22522250255539109,
+          "pushP": 0.29637894081943206,
+          "lossP": 0.4783985566251768,
+          "conditionalP": 0.3200906220994631,
+          "fairOdds": 3.1241152691104643
+        }
+      },
+      "quality": 1.0,
+      "state": {
+        "home": {
+          "elo": 1719.0082726872947,
+          "recentN": 8,
+          "goalsForMean": 0.875,
+          "goalsAgainstMean": 1.375,
+          "pointsShare": 0.3333333333333333,
+          "recentOpponentEloMean": 1690.901301736621,
+          "daysSinceMatch": 4
+        },
+        "away": {
+          "elo": 1616.8806140406514,
+          "recentN": 8,
+          "goalsForMean": 1.125,
+          "goalsAgainstMean": 2.75,
+          "pointsShare": 0.125,
+          "recentOpponentEloMean": 1828.5078423499708,
+          "daysSinceMatch": 4
+        },
+        "eloDiffWithHomeAdvantage": 167.12765864664334
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": true,
+        "recentPerformanceInteractionTested": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger remains unpromoted; recent interaction is research-only"
+      },
+      "venueContext": {
+        "status": "VERIFIED_THIRD_COUNTRY_NEUTRAL_OR_DISPLACED",
+        "neutralSite": null,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "venueCountryEvidence": "venue country matches neither national team; nominal home boost removed",
+        "homeAdvantageApplied": false,
+        "homeContextProbability": {
+          "H": 0.5977676330462722,
+          "D": 0.24253054010500336,
+          "A": 0.15970182684872442
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.4715209600911295,
+          "D": 0.2977901641231257,
+          "A": 0.23068887578574468
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401917874",
+      "capture": {
+        "capturedAt": "2026-12-02T10:59:18.454843Z",
+        "kickoffUtc": "2026-12-02T21:30:00Z",
+        "leadMinutes": 630.6924192833334,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401917874",
+        "home": "Panama",
+        "away": "Haiti",
+        "kickoff": "2026-12-02T21:30Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Texas Health Mansfield Stadium",
+          "city": "Mansfield",
+          "country": "USA"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 14137,
+          "slug": "play-in"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "18969",
+          "name": "Concacaf W Championship",
+          "slug": "concacaf.womens.championship",
+          "abbreviation": "Concacaf W Championship"
+        },
+        "rosters": [
+          {
+            "teamId": "2895",
+            "team": "Panama",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2891",
+            "team": "Haiti",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "18969",
+        "name": "Concacaf W Championship",
+        "slug": "concacaf.womens.championship",
+        "abbreviation": "Concacaf W Championship"
+      },
+      "resolvedNamespaceBlock": "RESOLVED_WOMENS_COMPETITION",
+      "cleanProspectiveEligible": false,
+      "recentPerformanceInteraction": {
+        "selectedWeights": [
+          -0.2,
+          0.1,
+          0.15,
+          0.05
+        ],
+        "explanation": {
+          "pointsShareDiff": 0.20833333333333331,
+          "recentGoalDiffDiff": 1.125,
+          "recentOpponentStrengthDiff": -0.3440163515333745,
+          "restDiffScaled": 0.0,
+          "availability": {
+            "pointsShare": true,
+            "goalsForMean": true,
+            "goalsAgainstMean": true,
+            "recentOpponentEloMean": true,
+            "daysSinceMatch": true
+          },
+          "weights": {
+            "pointsShare": -0.2,
+            "goalDifference": 0.1,
+            "opponentStrength": 0.15,
+            "rest": 0.05
+          },
+          "contributions": [
+            -0.041666666666666664,
+            0.1125,
+            -0.051602452730006174,
+            0.0
+          ],
+          "totalLogitAdjustment": 0.019230880603327165
+        },
+        "validatedHoldoutImprovement": true,
+        "predictiveInfluenceAllowedInResearchChallenger": true
+      },
+      "baseStructuralProbabilityBeforeRecentInteraction": {
+        "H": 0.4715209600911295,
+        "D": 0.2977901641231257,
+        "A": 0.23068887578574468
+      }
+    }
+  ]
+}
