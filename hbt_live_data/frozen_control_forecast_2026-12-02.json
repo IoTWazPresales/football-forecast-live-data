@@ -1,0 +1,373 @@
+{
+  "schemaVersion": "HBT-FROZEN-CONTROL-FORECAST-1",
+  "sourceFile": "exact HBT-0.4a frozen browser deployment snapshot",
+  "sourceExportedAt": "2026-12-02T07:48:17.751Z",
+  "sourceLabVersion": "HBT-1.1.2L-R1",
+  "sourceEngineVersion": "HBT-0.4a exact frozen L0 snapshot bridge",
+  "targetDate": "2026-12-02",
+  "policy": {
+    "prospectiveExport": true,
+    "bookmakerOddsUsed": false,
+    "bookmakerOddsUsedInSimulation": false,
+    "predictiveModelMutated": false,
+    "retrainingPerformed": false,
+    "retuningPerformed": false,
+    "generalFutureLiveFeed": false,
+    "scope": "Date-scoped forecasts emitted only after exact HBT-0.4a frozen-state golden parity.",
+    "missingFixtureSemantics": "unknown/not forecast in this export; never infer a probability",
+    "goldenParityRequired": true,
+    "goldenParityTolerance": 1e-9,
+    "targetStateAsOfExclusive": "2026-12-02"
+  },
+  "bridge": {
+    "version": "HBT-FROZEN-FORECAST-BRIDGE-1.4-EXACT-SNAPSHOT",
+    "weightsSource": "exact frozen HBT-0.4a browser snapshot",
+    "snapshotCreated": "2026-09-11T20:30:57.701Z",
+    "snapshotDataCutoff": "2026-09-07",
+    "sourceSnapshotSha256": "c9b53377b8733d63a50413d7a1d3b3287c49c686e24eb75f944861423c3e8eb8",
+    "compactPayloadSha256": "3921c17a6f496412ddfb4e1a22d66d102cf58ccae2e0204d796422d526ce0cdb",
+    "goldenForecastDate": "2026-09-15",
+    "goldenMaxAbsError": 1.1102230246251565e-16,
+    "targetStateAsOfExclusive": "2026-12-02",
+    "incrementalMatches": 146,
+    "sourceFailures": [
+      {
+        "source": "2026-27/sco.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/tr.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/uefa.cl",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "crossLeagueLinks": 0,
+    "newStates": 4,
+    "unresolvedUpdates": 0,
+    "excluded": [
+      {
+        "fixture": "Barcelona vs Atlético Madrid",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "18:00",
+        "league": "es.1",
+        "home": "Real Sociedad",
+        "away": "Real Madrid",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 2327d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.7149469194272144,
+      "probs": [
+        0.18129940023105048,
+        0.2530778953367596,
+        0.5656227044321899
+      ],
+      "pick": "Real Madrid",
+      "pickProb": 0.5656227044321899,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.18129940023105048,
+          0.2530778953367596,
+          0.5656227044321899
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.8397048780210361,
+      "probs": [
+        0.5188824588559118,
+        0.26256065118744604,
+        0.2185568899566422
+      ],
+      "pick": "Chelsea",
+      "pickProb": 0.5188824588559118,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5188824588559118,
+          0.26256065118744604,
+          0.2185568899566422
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Hull City",
+        "away": "Nottingham Forest",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8159945344329023,
+      "probs": [
+        0.3333249698513069,
+        0.2863061010033476,
+        0.3803689291453456
+      ],
+      "pick": "Nottingham Forest",
+      "pickProb": 0.3803689291453456,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.3333249698513069,
+          0.2863061010033476,
+          0.3803689291453456
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Liverpool",
+        "away": "Sunderland",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.8423165335500704,
+      "probs": [
+        0.5731855854138032,
+        0.24983703542197525,
+        0.1769773791642216
+      ],
+      "pick": "Liverpool",
+      "pickProb": 0.5731855854138032,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5731855854138032,
+          0.24983703542197525,
+          0.1769773791642216
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Manchester City",
+        "away": "Leeds United",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "A",
+      "rawTier": "A",
+      "quality": 0.841384745040957,
+      "probs": [
+        0.7068190775319644,
+        0.19678182465796767,
+        0.09639909781006807
+      ],
+      "pick": "Manchester City",
+      "pickProb": 0.7068190775319644,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.7068190775319644,
+          0.19678182465796767,
+          0.09639909781006807
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "20:15",
+        "league": "en.1",
+        "home": "AFC Bournemouth",
+        "away": "Brighton & Hove Albion",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8041106092934792,
+      "probs": [
+        0.394567972909594,
+        0.2885510110913756,
+        0.3168810159990303
+      ],
+      "pick": "AFC Bournemouth",
+      "pickProb": 0.394567972909594,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.394567972909594,
+          0.2885510110913756,
+          0.3168810159990303
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "20:15",
+        "league": "en.1",
+        "home": "Aston Villa",
+        "away": "Everton",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8244846597928476,
+      "probs": [
+        0.4846211124603531,
+        0.2719362464712527,
+        0.2434426410683942
+      ],
+      "pick": "Aston Villa",
+      "pickProb": 0.4846211124603531,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4846211124603531,
+          0.2719362464712527,
+          0.2434426410683942
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "20:15",
+        "league": "en.1",
+        "home": "Brentford",
+        "away": "Arsenal",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.46441458815040226,
+      "probs": [
+        0.6763566944589647,
+        0.20415075068392152,
+        0.11949255485711369
+      ],
+      "pick": "Brentford",
+      "pickProb": 0.6763566944589647,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.6763566944589647,
+          0.20415075068392152,
+          0.11949255485711369
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-02",
+        "time": "20:15",
+        "league": "en.1",
+        "home": "Newcastle United",
+        "away": "Manchester United",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "good",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8360253698367911,
+      "probs": [
+        0.33941438110049194,
+        0.28000860604979927,
+        0.3805770128497089
+      ],
+      "pick": "Manchester United",
+      "pickProb": 0.3805770128497089,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.33941438110049194,
+          0.28000860604979927,
+          0.3805770128497089
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    }
+  ]
+}
