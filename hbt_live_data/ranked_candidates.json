@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-07",
+  "targetDate": "2026-12-08",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,30 +22,29 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 32,
-    "classifiedRows": 32,
-    "FALLBACK": 2,
+    "fixturesDiscovered": 57,
+    "classifiedRows": 57,
+    "FALLBACK": 0,
     "FULL_MODEL": 0,
-    "INSUFFICIENT_DATA": 2,
+    "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 28,
-    "forecastRowsAvailable": 2,
-    "forecastRowsMatched": 2,
+    "UNSUPPORTED_COMPETITION": 57,
+    "forecastRowsAvailable": 0,
+    "forecastRowsMatched": 0,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
       "2026-27-keuken-kampioen-divisie",
-      "2026-27-ligue-2",
-      "2026-27-saudi-pro-league",
-      "2026-27-turkish-super-lig",
-      "2026-bolivian-liga-profesional",
-      "Ekstraklasa",
-      "first-phase",
+      "2026-27-south-african-premiership",
+      "2026-27-spanish-liga-f",
+      "group-stage",
+      "league-phase",
       "league-stage",
-      "quarterfinals",
+      "playoff-finals---2nd-stage",
+      "playoffs---semifinals",
       "regular-season",
-      "second-round"
+      "round-of-32"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
     "previousProspectiveCoverageRegressions": [],
@@ -57,16 +56,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 2,
+    "rankEligibleFixtures": 0,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 2,
+    "fallbackRankEligible": 0,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-07T09:04:23Z",
+    "generatedAt": "2026-12-07T22:47:04Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -108,187 +107,9 @@
     "note": "Reference only. Ranking does not alter, remove, replace, or retrospectively optimise Test A."
   },
   "rankings": {
-    "highestRawDeployedPickProbability": [
-      {
-        "competition": "2026-27-laliga",
-        "kickoff": "2026-12-07T20:00:00Z",
-        "home": "Sevilla",
-        "away": "Málaga",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Sevilla",
-        "pickProbability": 0.5441013414493997,
-        "probabilityOutput": [
-          0.5441013414493997,
-          0.2535030219146731,
-          0.20239563663592725
-        ],
-        "tier": "C",
-        "rawTier": "C",
-        "quality": 0.8362169640740175,
-        "forecastCoverage": "stale-ish 79d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-07T09:04:21.841Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-portuguese-primeira-liga",
-        "kickoff": "2026-12-07T20:15:00Z",
-        "home": "Alverca",
-        "away": "Moreirense",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Alverca",
-        "pickProbability": 0.46517084194306024,
-        "probabilityOutput": [
-          0.46517084194306024,
-          0.2638051437898683,
-          0.27102401426707146
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.811324798393685,
-        "forecastCoverage": "stale-ish 79d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-07T09:04:21.841Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      }
-    ],
+    "highestRawDeployedPickProbability": [],
     "strongestFullModelConfidence": [],
-    "fallbackOnly": [
-      {
-        "competition": "2026-27-laliga",
-        "kickoff": "2026-12-07T20:00:00Z",
-        "home": "Sevilla",
-        "away": "Málaga",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Sevilla",
-        "pickProbability": 0.5441013414493997,
-        "probabilityOutput": [
-          0.5441013414493997,
-          0.2535030219146731,
-          0.20239563663592725
-        ],
-        "tier": "C",
-        "rawTier": "C",
-        "quality": 0.8362169640740175,
-        "forecastCoverage": "stale-ish 79d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-07T09:04:21.841Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-portuguese-primeira-liga",
-        "kickoff": "2026-12-07T20:15:00Z",
-        "home": "Alverca",
-        "away": "Moreirense",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Alverca",
-        "pickProbability": 0.46517084194306024,
-        "probabilityOutput": [
-          0.46517084194306024,
-          0.2638051437898683,
-          0.27102401426707146
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.811324798393685,
-        "forecastCoverage": "stale-ish 79d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-07T09:04:21.841Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      }
-    ],
+    "fallbackOnly": [],
     "validatedEventForecasts": [],
     "eventMarketExcluded": [],
     "experimentalValueVsPrice": {
@@ -305,10 +126,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 30,
+      "count": 57,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 28,
-        "INSUFFICIENT_DATA": 2
+        "UNSUPPORTED_COMPETITION": 57
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
