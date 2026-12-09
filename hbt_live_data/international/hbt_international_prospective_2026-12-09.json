@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-PROSPECTIVE-2",
+  "version": "HBT-1.4-INTERNATIONAL-CONTEXT-2.1-VENUE-IDENTITY",
+  "generatedAt": "2026-12-09T00:59:57.396915Z",
+  "targetDate": "2026-12-09",
+  "source": "hbt_international_challenger_2026-12-09.json",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "postKickoffRowsExcludedFromProspectiveEvidence": true,
+    "venueContextMustBeVerifiedForCleanProspectiveEvidence": true,
+    "thirdCountryVenueRemovesNominalHomeAdvantage": true,
+    "officialXIIsContextOnlyUntilValidated": true,
+    "automaticPromotion": false,
+    "automaticFunding": false
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2026-12-09"
+    ],
+    "selectedParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8842945020773297,
+      "brier": 0.5206899405328139,
+      "accuracy": 0.6026258205689278,
+      "topPickECE": 0.01644032866381879
+    },
+    "holdout": {
+      "n": 1655,
+      "logLoss": 0.8456021818158641,
+      "brier": 0.49512587017061777,
+      "accuracy": 0.6157099697885197,
+      "topPickECE": 0.02706838510041379
+    },
+    "holdoutBaseline": {
+      "n": 1655,
+      "logLoss": 1.0450101798803741,
+      "brier": 0.6299674435023956,
+      "accuracy": 0.48338368580060426,
+      "topPickECE": 0.0013437744923909256
+    },
+    "competitiveHoldout": {
+      "n": 1186,
+      "logLoss": 0.8314952346243285,
+      "brier": 0.4854324331655532,
+      "accuracy": 0.627318718381113,
+      "topPickECE": 0.03589618296126637
+    },
+    "friendlyHoldout": {
+      "n": 469,
+      "logLoss": 0.8812756133066083,
+      "brier": 0.5196384848572009,
+      "accuracy": 0.5863539445628998,
+      "topPickECE": 0.02180709162946477
+    },
+    "beatsFixedHistoricalBaseRateOnLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation plus broader HBT-1.4 interaction/ablation validation"
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "summary": {
+    "v1InternationalRows": 1,
+    "preKickoffProspective": 1,
+    "postKickoffExcluded": 0,
+    "timingUnresolved": 0,
+    "cleanProspectiveEligible": 1,
+    "verifiedHomeCountry": 1,
+    "verifiedThirdCountryOrAway": 0,
+    "venueContextUnresolved": 0,
+    "xiProbeAttempted": 1,
+    "xiSummaryAvailable": 1,
+    "confirmedXI": 0
+  },
+  "prospectiveCandidates": [
+    {
+      "fixture": {
+        "home": "Peru",
+        "away": "Panama",
+        "kickoff": "2026-12-09T23:00:00Z",
+        "competition": "2026-international-friendly",
+        "competitionSlug": "2026-international-friendly"
+      },
+      "domain": "NATIONAL_FRIENDLY",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.5050927488541554,
+        "D": 0.2780244241090414,
+        "A": 0.21688282703680317
+      },
+      "pick": "H",
+      "pickProbability": 0.5050927488541554,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.7831171729631968,
+          "fairOdds": 1.276948117758868
+        },
+        "X2": {
+          "p": 0.49490725114584455,
+          "fairOdds": 2.0205806192670015
+        },
+        "12": {
+          "p": 0.7219755758909586,
+          "fairOdds": 1.3850884065793272
+        },
+        "HOME_DNB": {
+          "winP": 0.5050927488541554,
+          "pushP": 0.2780244241090414,
+          "lossP": 0.21688282703680317,
+          "conditionalP": 0.6995981106851745,
+          "fairOdds": 1.4293920820063637
+        },
+        "AWAY_DNB": {
+          "winP": 0.21688282703680317,
+          "pushP": 0.2780244241090414,
+          "lossP": 0.5050927488541554,
+          "conditionalP": 0.30040188931482553,
+          "fairOdds": 3.3288738705367646
+        }
+      },
+      "quality": 0.95,
+      "state": {
+        "home": {
+          "elo": 1726.276766524733,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 1.625,
+          "pointsShare": 0.3333333333333333,
+          "recentOpponentEloMean": 1770.2471968120367,
+          "daysSinceMatch": 26
+        },
+        "away": {
+          "elo": 1691.9360760424574,
+          "recentN": 8,
+          "goalsForMean": 0.375,
+          "goalsAgainstMean": 1.875,
+          "pointsShare": 0.20833333333333334,
+          "recentOpponentEloMean": 1707.3102978626969,
+          "daysSinceMatch": 7
+        },
+        "eloDiffWithHomeAdvantage": 99.34069048227548
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": false
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger remains unpromoted; bookmaker odds are not consumed here"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Estadio Inca Garcilaso de la Vega",
+          "city": "Cusco",
+          "country": "Peru"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.5050927488541554,
+          "D": 0.2780244241090414,
+          "A": 0.21688282703680317
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.37833783967919776,
+          "D": 0.3241655833774074,
+          "A": 0.2974965769433949
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401936213",
+      "capture": {
+        "capturedAt": "2026-12-09T00:59:57.396915Z",
+        "kickoffUtc": "2026-12-09T23:00:00Z",
+        "leadMinutes": 1320.0433847499999,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401936213",
+        "home": "Peru",
+        "away": "Panama",
+        "kickoff": "2026-12-09T23:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Estadio Inca Garcilaso de la Vega",
+          "city": "Cusco",
+          "country": "Peru"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13708,
+          "slug": "2026-international-friendly"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "3922",
+          "name": "International Friendly",
+          "slug": "fifa.friendly",
+          "abbreviation": "Men's International Friendly"
+        },
+        "rosters": [
+          {
+            "teamId": "211",
+            "team": "Peru",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2659",
+            "team": "Panama",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "3922",
+        "name": "International Friendly",
+        "slug": "fifa.friendly",
+        "abbreviation": "Men's International Friendly"
+      },
+      "resolvedNamespaceBlock": null,
+      "cleanProspectiveEligible": true
+    }
+  ],
+  "postKickoffResearchRows": [],
+  "timingUnresolvedRows": []
+}
