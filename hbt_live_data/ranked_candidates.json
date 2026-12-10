@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-09",
+  "targetDate": "2026-12-10",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,30 +22,27 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 49,
-    "classifiedRows": 49,
-    "FALLBACK": 1,
+    "fixturesDiscovered": 52,
+    "classifiedRows": 52,
+    "FALLBACK": 0,
     "FULL_MODEL": 0,
     "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 48,
-    "forecastRowsAvailable": 1,
-    "forecastRowsMatched": 1,
+    "UNSUPPORTED_COMPETITION": 52,
+    "forecastRowsAvailable": 0,
+    "forecastRowsMatched": 0,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
-      "2026-27-south-african-premiership",
-      "2026-27-spanish-liga-f",
-      "2026-international-friendly",
+      "2026-27-saudi-pro-league",
+      "2026-ncaa-division-i-women",
+      "apertura---finals",
       "apertura---semifinals",
       "apertura-playoffs---semifinals",
-      "group-stage",
       "league-phase",
-      "playoffs---semifinals",
       "regular-season",
-      "round-of-32",
-      "second-round"
+      "semifinals"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
     "previousProspectiveCoverageRegressions": [],
@@ -57,16 +54,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 1,
+    "rankEligibleFixtures": 0,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 1,
+    "fallbackRankEligible": 0,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-09T18:24:38Z",
+    "generatedAt": "2026-12-10T07:51:57Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -108,99 +105,9 @@
     "note": "Reference only. Ranking does not alter, remove, replace, or retrospectively optimise Test A."
   },
   "rankings": {
-    "highestRawDeployedPickProbability": [
-      {
-        "competition": "2026-27-laliga",
-        "kickoff": "2026-12-09T19:00:00Z",
-        "home": "Rayo Vallecano",
-        "away": "Athletic Club",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Athletic Club",
-        "pickProbability": 0.40219859451685525,
-        "probabilityOutput": [
-          0.32133462605311786,
-          0.2764667794300269,
-          0.40219859451685525
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.7030939936259996,
-        "forecastCoverage": "stale-ish 2762d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-09T18:24:37.545Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      }
-    ],
+    "highestRawDeployedPickProbability": [],
     "strongestFullModelConfidence": [],
-    "fallbackOnly": [
-      {
-        "competition": "2026-27-laliga",
-        "kickoff": "2026-12-09T19:00:00Z",
-        "home": "Rayo Vallecano",
-        "away": "Athletic Club",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Athletic Club",
-        "pickProbability": 0.40219859451685525,
-        "probabilityOutput": [
-          0.32133462605311786,
-          0.2764667794300269,
-          0.40219859451685525
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.7030939936259996,
-        "forecastCoverage": "stale-ish 2762d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-09T18:24:37.545Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      }
-    ],
+    "fallbackOnly": [],
     "validatedEventForecasts": [],
     "eventMarketExcluded": [],
     "experimentalValueVsPrice": {
@@ -217,9 +124,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 48,
+      "count": 52,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 48
+        "UNSUPPORTED_COMPETITION": 52
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
