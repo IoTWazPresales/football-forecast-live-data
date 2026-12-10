@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-INTERNATIONAL-SETTLEMENT-1",
   "version": "HBT-1.4-INTERNATIONAL-SETTLEMENT-1",
-  "generatedAt": "2026-12-09T12:47:52.293528Z",
+  "generatedAt": "2026-12-10T04:10:26.740791Z",
   "targetDate": "2026-12-09",
   "source": "hbt_international_intelligence_2026-12-09.json",
   "policy": {
@@ -15,29 +15,28 @@
     "automaticFunding": false
   },
   "summary": {
-    "cleanSettled": 0,
-    "pending": 1,
+    "cleanSettled": 1,
+    "pending": 0,
     "blocked": 0
   },
   "metrics": {
     "structuralOnly": {
-      "n": 0,
-      "logLoss": null,
-      "brier": null,
-      "accuracy": null
+      "n": 1,
+      "logLoss": 0.6830132054730743,
+      "brier": 0.36926892830137603,
+      "accuracy": 1.0
     },
     "recentInteractionChallenger": {
-      "n": 0,
-      "logLoss": null,
-      "brier": null,
-      "accuracy": null
+      "n": 1,
+      "logLoss": 0.5877559693151749,
+      "brier": 0.2999561727462171,
+      "accuracy": 1.0
     },
-    "recentInteractionImprovesLogLossAndBrierOnThisProspectiveSample": false,
+    "recentInteractionImprovesLogLossAndBrierOnThisProspectiveSample": true,
     "promotionEvidenceSufficient": false,
     "note": "Small clean prospective samples are confirmatory/hypothesis evidence only; promotion still requires accumulated prospective confirmation and full interaction/ablation gates."
   },
-  "settled": [],
-  "pending": [
+  "settled": [
     {
       "fixture": {
         "home": "Peru",
@@ -46,8 +45,27 @@
         "competition": "2026-international-friendly",
         "competitionSlug": "2026-international-friendly"
       },
-      "reason": "not completed"
+      "sourceFixtureId": "401936213",
+      "domain": "NATIONAL_FRIENDLY",
+      "result": "H",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "structuralProbs": {
+        "H": 0.5050927488541554,
+        "D": 0.2780244241090414,
+        "A": 0.21688282703680317
+      },
+      "challengerProbs": {
+        "H": 0.5555726089211436,
+        "D": 0.26512414784698923,
+        "A": 0.1793032432318672
+      },
+      "challengerPick": "H",
+      "challengerPickProbability": 0.5555726089211436
     }
   ],
+  "pending": [],
   "blocked": []
 }
