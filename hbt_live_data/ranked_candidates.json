@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-10",
+  "targetDate": "2026-12-11",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -24,25 +24,33 @@
   "coverage": {
     "fixturesDiscovered": 52,
     "classifiedRows": 52,
-    "FALLBACK": 0,
+    "FALLBACK": 3,
     "FULL_MODEL": 0,
-    "INSUFFICIENT_DATA": 0,
+    "INSUFFICIENT_DATA": 2,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 52,
-    "forecastRowsAvailable": 0,
-    "forecastRowsMatched": 0,
+    "UNSUPPORTED_COMPETITION": 47,
+    "forecastRowsAvailable": 3,
+    "forecastRowsMatched": 3,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
+      "2026-27-english-womens-super-league",
+      "2026-27-german-2-bundesliga",
+      "2026-27-keuken-kampioen-divisie",
+      "2026-27-ligue-2",
       "2026-27-saudi-pro-league",
-      "2026-ncaa-division-i-women",
-      "apertura---finals",
+      "2026-27-scottish-championship",
+      "2026-27-turkish-super-lig",
+      "2026-bolivian-liga-profesional",
+      "2026-club-friendly",
+      "2026-ncaa-division-i-men",
+      "2026-paraguayan-supercopa",
+      "Ekstraklasa",
       "apertura---semifinals",
-      "apertura-playoffs---semifinals",
-      "league-phase",
+      "final-stage",
       "regular-season",
-      "semifinals"
+      "round-of-16"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
     "previousProspectiveCoverageRegressions": [],
@@ -54,16 +62,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 0,
+    "rankEligibleFixtures": 3,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 0,
+    "fallbackRankEligible": 3,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-10T07:51:57Z",
+    "generatedAt": "2026-12-11T00:46:42Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -105,9 +113,275 @@
     "note": "Reference only. Ranking does not alter, remove, replace, or retrospectively optimise Test A."
   },
   "rankings": {
-    "highestRawDeployedPickProbability": [],
+    "highestRawDeployedPickProbability": [
+      {
+        "competition": "2026-27-laliga",
+        "kickoff": "2026-12-11T20:00:00Z",
+        "home": "Elche",
+        "away": "Sevilla",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Elche",
+        "pickProbability": 0.3984680010908354,
+        "probabilityOutput": [
+          0.3984680010908354,
+          0.273667992130896,
+          0.3278640067782685
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.8178037027819679,
+        "forecastCoverage": "stale-ish 84d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-11T00:46:40.676Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-portuguese-primeira-liga",
+        "kickoff": "2026-12-11T20:15:00Z",
+        "home": "Académico de Viseu",
+        "away": "Arouca",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Académico de Viseu",
+        "pickProbability": 0.3911457532698565,
+        "probabilityOutput": [
+          0.3911457532698565,
+          0.27858458384435375,
+          0.33026966288578985
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.5734653734156198,
+        "forecastCoverage": "stale-ish 83d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-11T00:46:40.676Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-ligue-1",
+        "kickoff": "2026-12-11T19:45:00Z",
+        "home": "AJ Auxerre",
+        "away": "Toulouse",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "AJ Auxerre",
+        "pickProbability": 0.3780188488676579,
+        "probabilityOutput": [
+          0.3780188488676579,
+          0.28159660234822126,
+          0.3403845487841208
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.8126486101150693,
+        "forecastCoverage": "stale-ish 83d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-11T00:46:40.676Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      }
+    ],
     "strongestFullModelConfidence": [],
-    "fallbackOnly": [],
+    "fallbackOnly": [
+      {
+        "competition": "2026-27-laliga",
+        "kickoff": "2026-12-11T20:00:00Z",
+        "home": "Elche",
+        "away": "Sevilla",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Elche",
+        "pickProbability": 0.3984680010908354,
+        "probabilityOutput": [
+          0.3984680010908354,
+          0.273667992130896,
+          0.3278640067782685
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.8178037027819679,
+        "forecastCoverage": "stale-ish 84d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-11T00:46:40.676Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-portuguese-primeira-liga",
+        "kickoff": "2026-12-11T20:15:00Z",
+        "home": "Académico de Viseu",
+        "away": "Arouca",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Académico de Viseu",
+        "pickProbability": 0.3911457532698565,
+        "probabilityOutput": [
+          0.3911457532698565,
+          0.27858458384435375,
+          0.33026966288578985
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.5734653734156198,
+        "forecastCoverage": "stale-ish 83d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-11T00:46:40.676Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-ligue-1",
+        "kickoff": "2026-12-11T19:45:00Z",
+        "home": "AJ Auxerre",
+        "away": "Toulouse",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "AJ Auxerre",
+        "pickProbability": 0.3780188488676579,
+        "probabilityOutput": [
+          0.3780188488676579,
+          0.28159660234822126,
+          0.3403845487841208
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.8126486101150693,
+        "forecastCoverage": "stale-ish 83d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-11T00:46:40.676Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      }
+    ],
     "validatedEventForecasts": [],
     "eventMarketExcluded": [],
     "experimentalValueVsPrice": {
@@ -124,9 +398,10 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 52,
+      "count": 49,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 52
+        "UNSUPPORTED_COMPETITION": 47,
+        "INSUFFICIENT_DATA": 2
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."

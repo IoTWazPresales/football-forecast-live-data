@@ -1,8 +1,8 @@
 {
   "schemaVersion": "HBT-FORECAST-BRIDGE-STATUS-1",
   "version": "HBT-FROZEN-FORECAST-BRIDGE-1.4-EXACT-SNAPSHOT",
-  "generatedAt": "2026-12-10T07:51:53.325Z",
-  "targetDate": "2026-12-10",
+  "generatedAt": "2026-12-11T00:46:36.787Z",
+  "targetDate": "2026-12-11",
   "policy": {
     "predictiveModel": "HBT-1.1.2L-R1",
     "bookmakerOddsUsed": false,
@@ -16,7 +16,7 @@
     "targetStateUpdatedThroughPreviousCompletedDay": true
   },
   "status": "READY",
-  "output": "frozen_control_forecast_2026-12-10.json",
+  "output": "frozen_control_forecast_2026-12-11.json",
   "frozenSnapshot": {
     "created": "2026-09-11T20:30:57.701Z",
     "dataCutoff": "2026-09-07",
@@ -27,7 +27,7 @@
     "aliases": 37
   },
   "stateAdvance": {
-    "targetStateAsOfExclusive": "2026-12-10",
+    "targetStateAsOfExclusive": "2026-12-11",
     "incrementalMatches": 146,
     "sourceFailures": [
       {
@@ -265,8 +265,34 @@
   },
   "target": {
     "discovered": 48,
-    "predictions": 0,
-    "excluded": []
+    "predictions": 3,
+    "excluded": [
+      {
+        "fixture": "Çorum FK vs Amed SFK",
+        "league": "tr.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "1. FC Magdeburg vs 1. FC Nürnberg",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Arminia Bielefeld vs Kaiserslautern",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Hamburg SV vs Schalke 04",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Udinese vs Frosinone",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      }
+    ]
   },
-  "runtimeMs": 2201.890601
+  "runtimeMs": 3891.7854359999997
 }
