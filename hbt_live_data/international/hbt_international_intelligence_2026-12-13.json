@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-INTELLIGENCE-3",
+  "version": "HBT-1.4-INTERNATIONAL-INTELLIGENCE-3-RECENT-INTERACTION",
+  "generatedAt": "2026-12-13T07:58:34Z",
+  "targetDate": "2026-12-13",
+  "source": "hbt_international_prospective_2026-12-13.json",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "missingIsZero": false,
+    "missingContributionNeutral": true,
+    "automaticPromotion": false,
+    "automaticFunding": false
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "recentSupplement": {
+    "attemptedDays": 45,
+    "loadedDays": 45,
+    "failedDays": 0,
+    "addedMatches": 204,
+    "from": "2026-10-29",
+    "through": "2026-12-12"
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2026-12-13"
+    ],
+    "baseParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selectedRecentWeights": {
+      "pointsShare": -0.2,
+      "goalDifference": 0.1,
+      "opponentStrength": 0.15,
+      "rest": 0.05
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8803430424395654,
+      "brier": 0.5182725494244027,
+      "accuracy": 0.600875273522976,
+      "topPickECE": 0.022516177614832395
+    },
+    "holdout": {
+      "n": 1656,
+      "logLoss": 0.8379653101391721,
+      "brier": 0.49100917053671883,
+      "accuracy": 0.6189613526570048,
+      "topPickECE": 0.014757132415608639
+    },
+    "structuralOnlyHoldout": {
+      "n": 1656,
+      "logLoss": 0.8455040000668649,
+      "brier": 0.49504986960185615,
+      "accuracy": 0.6159420289855072,
+      "topPickECE": 0.027350896492953285
+    },
+    "improvesHoldoutLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation and broader HBT-1.4 interaction/ablation validation"
+  },
+  "summary": {
+    "prospectiveRows": 1,
+    "recentInteractionApplied": 1,
+    "fundedRows": 0
+  },
+  "prospectiveCandidates": [
+    {
+      "fixture": {
+        "home": "United States",
+        "away": "Jamaica",
+        "kickoff": "2026-12-13T20:30:00Z",
+        "competition": "2026-international-friendly",
+        "competitionSlug": "2026-international-friendly"
+      },
+      "domain": "NATIONAL_FRIENDLY",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_PLUS_RECENT_CHALLENGER_V3",
+      "probs": {
+        "H": 0.6962981477521225,
+        "D": 0.20120210940837852,
+        "A": 0.10249974283949899
+      },
+      "pick": "H",
+      "pickProbability": 0.6962981477521225,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.8975002571605011,
+          "fairOdds": 1.1142058088805302
+        },
+        "X2": {
+          "p": 0.3037018522478775,
+          "fairOdds": 3.292702999992944
+        },
+        "12": {
+          "p": 0.7987978905916215,
+          "fairOdds": 1.251881122594553
+        },
+        "HOME_DNB": {
+          "winP": 0.6962981477521225,
+          "pushP": 0.20120210940837852,
+          "lossP": 0.10249974283949899,
+          "conditionalP": 0.871682506868435,
+          "fairOdds": 1.1472066860588408
+        },
+        "AWAY_DNB": {
+          "winP": 0.10249974283949899,
+          "pushP": 0.20120210940837852,
+          "lossP": 0.6962981477521225,
+          "conditionalP": 0.12831749313156499,
+          "fairOdds": 7.793169704263875
+        }
+      },
+      "quality": 0.95,
+      "state": {
+        "home": {
+          "elo": 1819.7041083357124,
+          "recentN": 8,
+          "goalsForMean": 3.0,
+          "goalsAgainstMean": 1.125,
+          "pointsShare": 0.625,
+          "recentOpponentEloMean": 1710.5202590338613,
+          "daysSinceMatch": 8
+        },
+        "away": {
+          "elo": 1676.1949148892768,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 1.25,
+          "pointsShare": 0.5,
+          "recentOpponentEloMean": 1735.3825283692531,
+          "daysSinceMatch": 8
+        },
+        "eloDiffWithHomeAdvantage": 208.50919344643557
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": false,
+        "recentPerformanceInteractionTested": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger remains unpromoted; recent interaction is research-only"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Chase Stadium",
+          "city": "Fort Lauderdale, Florida",
+          "country": "USA"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.6507170844769008,
+          "D": 0.21915595314112699,
+          "A": 0.13012696238197224
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.5289741240810018,
+          "D": 0.27731336417174607,
+          "A": 0.19371251174725226
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401930977",
+      "capture": {
+        "capturedAt": "2026-12-13T07:58:29.061331Z",
+        "kickoffUtc": "2026-12-13T20:30:00Z",
+        "leadMinutes": 751.5156444833334,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401930977",
+        "home": "United States",
+        "away": "Jamaica",
+        "kickoff": "2026-12-13T20:30Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Chase Stadium",
+          "city": "Fort Lauderdale, Florida",
+          "country": "USA"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13708,
+          "slug": "2026-international-friendly"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "3922",
+          "name": "International Friendly",
+          "slug": "fifa.friendly",
+          "abbreviation": "Men's International Friendly"
+        },
+        "rosters": [
+          {
+            "teamId": "660",
+            "team": "United States",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "1038",
+            "team": "Jamaica",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "3922",
+        "name": "International Friendly",
+        "slug": "fifa.friendly",
+        "abbreviation": "Men's International Friendly"
+      },
+      "resolvedNamespaceBlock": null,
+      "cleanProspectiveEligible": true,
+      "recentPerformanceInteraction": {
+        "selectedWeights": [
+          -0.2,
+          0.1,
+          0.15,
+          0.05
+        ],
+        "explanation": {
+          "pointsShareDiff": 0.125,
+          "recentGoalDiffDiff": 1.875,
+          "recentOpponentStrengthDiff": -0.06215567333847957,
+          "restDiffScaled": 0.0,
+          "availability": {
+            "pointsShare": true,
+            "goalsForMean": true,
+            "goalsAgainstMean": true,
+            "recentOpponentEloMean": true,
+            "daysSinceMatch": true
+          },
+          "weights": {
+            "pointsShare": -0.2,
+            "goalDifference": 0.1,
+            "opponentStrength": 0.15,
+            "rest": 0.05
+          },
+          "contributions": [
+            -0.025,
+            0.1875,
+            -0.009323351000771935,
+            0.0
+          ],
+          "totalLogitAdjustment": 0.15317664899922806
+        },
+        "validatedHoldoutImprovement": true,
+        "predictiveInfluenceAllowedInResearchChallenger": true
+      },
+      "baseStructuralProbabilityBeforeRecentInteraction": {
+        "H": 0.6507170844769008,
+        "D": 0.21915595314112699,
+        "A": 0.13012696238197224
+      }
+    }
+  ]
+}

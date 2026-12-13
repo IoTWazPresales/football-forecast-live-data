@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-PROSPECTIVE-2",
+  "version": "HBT-1.4-INTERNATIONAL-CONTEXT-2.1-VENUE-IDENTITY",
+  "generatedAt": "2026-12-13T07:58:29.061331Z",
+  "targetDate": "2026-12-13",
+  "source": "hbt_international_challenger_2026-12-13.json",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "postKickoffRowsExcludedFromProspectiveEvidence": true,
+    "venueContextMustBeVerifiedForCleanProspectiveEvidence": true,
+    "thirdCountryVenueRemovesNominalHomeAdvantage": true,
+    "officialXIIsContextOnlyUntilValidated": true,
+    "automaticPromotion": false,
+    "automaticFunding": false
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2026-12-13"
+    ],
+    "selectedParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8842945020773297,
+      "brier": 0.5206899405328139,
+      "accuracy": 0.6026258205689278,
+      "topPickECE": 0.01644032866381879
+    },
+    "holdout": {
+      "n": 1656,
+      "logLoss": 0.8455040000668649,
+      "brier": 0.49504986960185615,
+      "accuracy": 0.6159420289855072,
+      "topPickECE": 0.027350896492953285
+    },
+    "holdoutBaseline": {
+      "n": 1656,
+      "logLoss": 1.0448197923108906,
+      "brier": 0.6298309806950201,
+      "accuracy": 0.483695652173913,
+      "topPickECE": 0.0016557408656996953
+    },
+    "competitiveHoldout": {
+      "n": 1186,
+      "logLoss": 0.8314952346243285,
+      "brier": 0.4854324331655532,
+      "accuracy": 0.627318718381113,
+      "topPickECE": 0.03589618296126637
+    },
+    "friendlyHoldout": {
+      "n": 470,
+      "logLoss": 0.8808537783963242,
+      "brier": 0.5193185496304864,
+      "accuracy": 0.5872340425531914,
+      "topPickECE": 0.022813687713542162
+    },
+    "beatsFixedHistoricalBaseRateOnLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation plus broader HBT-1.4 interaction/ablation validation"
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "summary": {
+    "v1InternationalRows": 1,
+    "preKickoffProspective": 1,
+    "postKickoffExcluded": 0,
+    "timingUnresolved": 0,
+    "cleanProspectiveEligible": 1,
+    "verifiedHomeCountry": 1,
+    "verifiedThirdCountryOrAway": 0,
+    "venueContextUnresolved": 0,
+    "xiProbeAttempted": 1,
+    "xiSummaryAvailable": 1,
+    "confirmedXI": 0
+  },
+  "prospectiveCandidates": [
+    {
+      "fixture": {
+        "home": "United States",
+        "away": "Jamaica",
+        "kickoff": "2026-12-13T20:30:00Z",
+        "competition": "2026-international-friendly",
+        "competitionSlug": "2026-international-friendly"
+      },
+      "domain": "NATIONAL_FRIENDLY",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_CHALLENGER_V1",
+      "probs": {
+        "H": 0.6507170844769008,
+        "D": 0.21915595314112699,
+        "A": 0.13012696238197224
+      },
+      "pick": "H",
+      "pickProbability": 0.6507170844769008,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.8698730376180278,
+          "fairOdds": 1.149593051807076
+        },
+        "X2": {
+          "p": 0.3492829155230992,
+          "fairOdds": 2.8630086258366303
+        },
+        "12": {
+          "p": 0.7808440468588731,
+          "fairOdds": 1.280665459412456
+        },
+        "HOME_DNB": {
+          "winP": 0.6507170844769008,
+          "pushP": 0.21915595314112699,
+          "lossP": 0.13012696238197224,
+          "conditionalP": 0.8333508939391441,
+          "fairOdds": 1.199974713260493
+        },
+        "AWAY_DNB": {
+          "winP": 0.13012696238197224,
+          "pushP": 0.21915595314112699,
+          "lossP": 0.6507170844769008,
+          "conditionalP": 0.16664910606085587,
+          "fairOdds": 6.000632248425181
+        }
+      },
+      "quality": 0.95,
+      "state": {
+        "home": {
+          "elo": 1819.7041083357124,
+          "recentN": 8,
+          "goalsForMean": 3.0,
+          "goalsAgainstMean": 1.125,
+          "pointsShare": 0.625,
+          "recentOpponentEloMean": 1710.5202590338613,
+          "daysSinceMatch": 8
+        },
+        "away": {
+          "elo": 1676.1949148892768,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 1.25,
+          "pointsShare": 0.5,
+          "recentOpponentEloMean": 1735.3825283692531,
+          "daysSinceMatch": 8
+        },
+        "eloDiffWithHomeAdvantage": 208.50919344643557
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": true,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": false
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger remains unpromoted; bookmaker odds are not consumed here"
+      },
+      "venueContext": {
+        "status": "VERIFIED_HOME_COUNTRY",
+        "neutralSite": null,
+        "venue": {
+          "name": "Chase Stadium",
+          "city": "Fort Lauderdale, Florida",
+          "country": "USA"
+        },
+        "venueCountryEvidence": "venue country matches nominal home national team",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.6507170844769008,
+          "D": 0.21915595314112699,
+          "A": 0.13012696238197224
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.5289741240810018,
+          "D": 0.27731336417174607,
+          "A": 0.19371251174725226
+        },
+        "probabilityContextVerified": true
+      },
+      "sourceFixtureId": "401930977",
+      "capture": {
+        "capturedAt": "2026-12-13T07:58:29.061331Z",
+        "kickoffUtc": "2026-12-13T20:30:00Z",
+        "leadMinutes": 751.5156444833334,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401930977",
+        "home": "United States",
+        "away": "Jamaica",
+        "kickoff": "2026-12-13T20:30Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": "Chase Stadium",
+          "city": "Fort Lauderdale, Florida",
+          "country": "USA"
+        },
+        "eventSeason": {
+          "year": 2026,
+          "type": 13708,
+          "slug": "2026-international-friendly"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "3922",
+          "name": "International Friendly",
+          "slug": "fifa.friendly",
+          "abbreviation": "Men's International Friendly"
+        },
+        "rosters": [
+          {
+            "teamId": "660",
+            "team": "United States",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "1038",
+            "team": "Jamaica",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "3922",
+        "name": "International Friendly",
+        "slug": "fifa.friendly",
+        "abbreviation": "Men's International Friendly"
+      },
+      "resolvedNamespaceBlock": null,
+      "cleanProspectiveEligible": true
+    }
+  ],
+  "postKickoffResearchRows": [],
+  "timingUnresolvedRows": []
+}
