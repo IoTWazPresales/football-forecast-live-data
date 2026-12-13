@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-INTERNATIONAL-SETTLEMENT-1",
   "version": "HBT-1.4-INTERNATIONAL-SETTLEMENT-1",
-  "generatedAt": "2026-12-13T07:58:38.093729Z",
+  "generatedAt": "2026-12-13T23:49:30.153679Z",
   "targetDate": "2026-12-13",
   "source": "hbt_international_intelligence_2026-12-13.json",
   "policy": {
@@ -15,29 +15,28 @@
     "automaticFunding": false
   },
   "summary": {
-    "cleanSettled": 0,
-    "pending": 1,
+    "cleanSettled": 1,
+    "pending": 0,
     "blocked": 0
   },
   "metrics": {
     "structuralOnly": {
-      "n": 0,
-      "logLoss": null,
-      "brier": null,
-      "accuracy": null
+      "n": 1,
+      "logLoss": 0.4296803172904446,
+      "brier": 0.1869609132122715,
+      "accuracy": 1.0
     },
     "recentInteractionChallenger": {
-      "n": 0,
-      "logLoss": null,
-      "brier": null,
-      "accuracy": null
+      "n": 1,
+      "logLoss": 0.36197733716625285,
+      "brier": 0.14322330117133614,
+      "accuracy": 1.0
     },
-    "recentInteractionImprovesLogLossAndBrierOnThisProspectiveSample": false,
+    "recentInteractionImprovesLogLossAndBrierOnThisProspectiveSample": true,
     "promotionEvidenceSufficient": false,
     "note": "Small clean prospective samples are confirmatory/hypothesis evidence only; promotion still requires accumulated prospective confirmation and full interaction/ablation gates."
   },
-  "settled": [],
-  "pending": [
+  "settled": [
     {
       "fixture": {
         "home": "United States",
@@ -46,8 +45,27 @@
         "competition": "2026-international-friendly",
         "competitionSlug": "2026-international-friendly"
       },
-      "reason": "not completed"
+      "sourceFixtureId": "401930977",
+      "domain": "NATIONAL_FRIENDLY",
+      "result": "H",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "structuralProbs": {
+        "H": 0.6507170844769008,
+        "D": 0.21915595314112699,
+        "A": 0.13012696238197224
+      },
+      "challengerProbs": {
+        "H": 0.6962981477521225,
+        "D": 0.20120210940837852,
+        "A": 0.10249974283949899
+      },
+      "challengerPick": "H",
+      "challengerPickProbability": 0.6962981477521225
     }
   ],
+  "pending": [],
   "blocked": []
 }
