@@ -7,6 +7,10 @@ on:
     paths:
       - 'scripts/hbt_build_market_first_preview_v1.py'
       - 'scripts/hbt_build_betting_desk_v1.py'
+      - 'scripts/hbt_recovered_dashboard_research.py'
+      - 'scripts/hbt_fusion_projection_preflight_v1.mjs'
+      - 'scripts/hbt_recovered_fusion_shadow.mjs'
+      - 'tests/test_hbt_recovered_dashboard_research.py'
       - 'tests/test_hbt_market_first_preview.py'
       - 'tests/test_hbt_market_first_board.py'
       - '.github/workflows/hbt_market_first_preview.yml'
@@ -26,6 +30,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -42,6 +49,13 @@ jobs:
             echo "HBT_TARGET_DATE=$REQUESTED_DATE" >> "$GITHUB_ENV"
           else
             echo "HBT_TARGET_DATE=$(TZ=Africa/Johannesburg date +%Y-%m-%d)" >> "$GITHUB_ENV"
+          fi
+      - name: Generate hash-linked recovered projection if a frozen date is available
+        run: |
+          if [ -f "hbt_live_data/frozen_control_forecast_$HBT_TARGET_DATE.json" ]; then
+            node scripts/hbt_fusion_projection_preflight_v1.mjs --date "$HBT_TARGET_DATE"
+          else
+            echo "No frozen forecast for selected date; dashboard must show missing projection."
           fi
       - name: Generate read-only, interactive market-first dashboard
         run: |

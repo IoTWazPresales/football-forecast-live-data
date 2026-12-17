@@ -23,6 +23,7 @@ import hbt_execution_surface_v1 as base
 import hbt_execution_surface_v1_3 as governed
 from hbt_build_prospective_card_v2 import market_map
 from hbt_train_event_models_v4 import ptail
+from hbt_recovered_dashboard_research import audit_projection
 
 ROOT = Path(__file__).resolve().parents[1] / "hbt_live_data"
 VERSION = "HBT-BETTING-DESK-1-RESEARCH"
@@ -364,6 +365,7 @@ def build(target, data_root=ROOT, now=None, price_path=None):
     if recovered and (recovered.get("targetDate") != target or
             (recovered.get("sourceHashes") or {}).get("control") != hashlib.sha256(paths["forecast"].read_bytes()).hexdigest()):
         recovered = {"status": "BLOCKED_SOURCE_MISMATCH", "predictions": [], "summary": {}}
+    fusion_audit = audit_projection(data_root, target, now, forecast, forecast_markets)
     return {"schemaVersion": "HBT-BETTING-DESK-1", "version": VERSION, "targetDate": target,
         "generatedAt": base.iso(now), "readiness": "VALUE_CANDIDATES_REQUIRE_REVIEW" if actionable else "NO_EXECUTABLE_BETS",
         "policy": {"bookmakerOddsAreDecisionLayerOnly": True, "marketFirstRankingIncludesBlockedAndNegativeEV": True,
@@ -396,6 +398,7 @@ def build(target, data_root=ROOT, now=None, price_path=None):
             key=lambda r: -r["market"]["profitProbability"]),
         "unscoredFixtures": unscored, "previouslyScoredMissingNow": disappeared,
         "recoveredFusionResearch": recovered,
+        "recoveredFusionProjection": fusion_audit,
         "chains": chain_candidates(fixtures)}
 
 

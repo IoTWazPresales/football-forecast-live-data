@@ -29,6 +29,10 @@ try {
   report.projectedFixtures=projections;
   const shadow=buildShadow(date,root,new Date());
   report.shadowSummary=shadow.summary;
+  // Keep the projected result as a separate, hash-bound research artifact.
+  // Never publish it as the original L0 capture.
+  report.projectedSha256=sha(fs.readFileSync(file));
+  report.shadowResult=shadow;
   report.shadowForecasts=shadow.predictions.map(p=>({fixture:p.fixture,status:p.status,mode:p.predictionMode||null,reason:p.reason||null,hasScoreModel:!!p.scoreMarkets,diagnostics:p.diagnostics||null}));
 } catch(e) {
   report.error=String(e);process.exitCode=2;

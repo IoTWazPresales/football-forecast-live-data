@@ -46,6 +46,7 @@ footer{color:var(--dim);font-size:12px;margin-top:28px}
 <label><input id="onlyPriced" type="checkbox">Quoted markets only</label>
 <label><input id="onlyValue" type="checkbox">Nonnegative EV only</label></div>
 <div class="help">Win probability is not a guarantee or a calibrated live edge. DNB refunds are not wins. Prices, when available, must include independent timestamped provenance. Missing means unavailable, not zero.</div><div id="fixtureList"></div></section>
+<section class="section"><h2>Recovered Fusion / L4 research</h2><p class="help" id="fusionSource"></p><div id="fusionResearch"></div></section>
 <section class="section"><h2>2–4-leg shadow chains</h2><p class="help">Each chain uses distinct fixtures. Multiplying marginal probabilities assumes independence; the displayed probability bounds show how uncertain that assumption is. All chains remain research-only until the dependence and settlement rules are validated.</p><div id="chains"></div></section>
 <section class="section"><h2>Discovered fixtures without model forecasts</h2><div class="help" id="unscoredLabel"></div><details><summary>View coverage gaps</summary><div class="data-table"><table><thead><tr><th>Fixture</th><th>Kickoff (SAST)</th><th>Competition</th><th>Coverage</th></tr></thead><tbody id="unscored"></tbody></table></div></details></section>
 <footer><div id="source"></div> Read-only, snapshot-based. Never place bets from an expired screenshot or quote. No forecasts or pricing data are manufactured.</footer>
@@ -98,6 +99,12 @@ function renderFixtures(){
     '<div class="data-table"><table><thead><tr><th>Selection</th><th>Win chance</th><th>Refund</th><th>Fair odds</th><th>Current odds</th><th>EV/R1</th><th>Evidence</th><th>Blockers</th></tr></thead><tbody>'+markets.map(mkRow).join("")+'</tbody></table></div></div></details>';
  }).join("")||'<p class="missing">No scored fixtures or selections match these filters.</p>';
 }
+function renderFusion(){
+ const r=desk.recoveredFusionProjection||{}, rows=r.fixtures||[];
+ $("fusionSource").textContent=(r.status||"PROJECTION_MISSING")+" · Forecast as of: "+(r.generatedAt||"unavailable")+" · Performance as of: "+(r.performanceAsOf||"unavailable")+". Recovered research is separate from frozen L0; no prices or stake authorisation.";
+ $("fusionResearch").innerHTML=rows.map(f=>'<details class="fixture"><summary>'+esc(fxName(f.fixture))+' <span class="tag">'+esc(f.predictionMode||f.status)+'</span></summary><div class="fixture-details">'+
+ ((f.markets||[]).length?'<div class="data-table"><table><thead><tr><th>Selection</th><th>Research win probability</th><th>Refund</th><th>Source</th></tr></thead><tbody>'+f.markets.map(m=>'<tr><td>'+esc(m.selection)+'</td><td>'+pct(m.winProbability)+'</td><td>'+pct(m.pushProbability)+'</td><td>'+esc(m.source)+'</td></tr>').join("")+'</tbody></table></div>':'<p class="missing">'+esc(f.reason||"Unavailable")+'</p>')+'</div></details>').join("")||'<p class="missing">No verified recovered projection for this date.</p>';
+}
 function renderChains(){
  const chains=(desk.chains||[]).slice(0,16);
  $("chains").innerHTML=chains.map(c=>'<div class="chain"><div class="flex"><strong>'+esc(c.legCount)+'-leg '+esc(c.objective||"SHADOW")+'</strong><span class="tag">Research only</span></div>'+
@@ -110,7 +117,7 @@ $("unscoredLabel").textContent=gaps.length+" discovered fixtures have no support
 $("unscored").innerHTML=gaps.map(f=>'<tr><td>'+esc(fxName(f))+'</td><td>'+esc(ko(f.kickoff))+'</td><td>'+esc(f.competition||f.leagueHint)+'</td><td>'+esc(f.hbtSupportLevel||f.classificationReason)+'</td></tr>').join("");
 $("source").textContent="Snapshot: "+(desk.targetDate||"unknown")+" · Generated: "+(desk.generatedAt||"unknown")+" · Modelled markets only.";
 ["query","order","onlyPriced","onlyValue"].forEach(id=>$(id).addEventListener("input",renderFixtures));
-renderFixtures();renderChains();
+renderFixtures();renderChains();renderFusion();
 </script></body></html>'''
 
 
