@@ -1,0 +1,623 @@
+{
+  "schemaVersion": "HBT-FROZEN-CONTROL-FORECAST-1",
+  "sourceFile": "exact HBT-0.4a frozen browser deployment snapshot",
+  "sourceExportedAt": "2026-12-19T22:04:27.069Z",
+  "sourceLabVersion": "HBT-1.1.2L-R1",
+  "sourceEngineVersion": "HBT-0.4a exact frozen L0 snapshot bridge",
+  "targetDate": "2026-12-20",
+  "policy": {
+    "prospectiveExport": true,
+    "bookmakerOddsUsed": false,
+    "bookmakerOddsUsedInSimulation": false,
+    "predictiveModelMutated": false,
+    "retrainingPerformed": false,
+    "retuningPerformed": false,
+    "generalFutureLiveFeed": false,
+    "scope": "Date-scoped forecasts emitted only after exact HBT-0.4a frozen-state golden parity.",
+    "missingFixtureSemantics": "unknown/not forecast in this export; never infer a probability",
+    "goldenParityRequired": true,
+    "goldenParityTolerance": 1e-9,
+    "targetStateAsOfExclusive": "2026-12-20"
+  },
+  "bridge": {
+    "version": "HBT-FROZEN-FORECAST-BRIDGE-1.4-EXACT-SNAPSHOT",
+    "weightsSource": "exact frozen HBT-0.4a browser snapshot",
+    "snapshotCreated": "2026-09-11T20:30:57.701Z",
+    "snapshotDataCutoff": "2026-09-07",
+    "sourceSnapshotSha256": "c9b53377b8733d63a50413d7a1d3b3287c49c686e24eb75f944861423c3e8eb8",
+    "compactPayloadSha256": "3921c17a6f496412ddfb4e1a22d66d102cf58ccae2e0204d796422d526ce0cdb",
+    "goldenForecastDate": "2026-09-15",
+    "goldenMaxAbsError": 1.1102230246251565e-16,
+    "targetStateAsOfExclusive": "2026-12-20",
+    "incrementalMatches": 146,
+    "sourceFailures": [
+      {
+        "source": "2026-27/sco.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/tr.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/uefa.cl",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "crossLeagueLinks": 0,
+    "newStates": 4,
+    "unresolvedUpdates": 0,
+    "excluded": [
+      {
+        "fixture": "Genclerbirligi vs Çorum FK",
+        "league": "tr.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Fiorentina vs Bologna",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Hannover 96 vs Kaiserslautern",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Torino vs Cagliari",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Celta Vigo vs Atlético Madrid",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "C.D. Nacional vs Moreirense",
+        "league": "pt.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Ajax Amsterdam vs FC Utrecht",
+        "league": "nl.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Heerenveen vs De Graafschap",
+        "league": "nl.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "1. FC Union Berlin vs TSG Hoffenheim",
+        "league": "de.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Genoa vs Udinese",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Alavés vs Elche",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Getafe vs Levante",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Estrela vs Maritimo",
+        "league": "pt.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Deportivo vs Real Madrid",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Santa Clara vs Vitória de Guimaraes",
+        "league": "pt.1",
+        "reason": "unresolved team identity"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "11:15",
+        "league": "nl.1",
+        "home": "FC Twente",
+        "away": "AZ Alkmaar",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 1302d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7022081429957392,
+      "probs": [
+        0.45094524807016706,
+        0.2678396653855052,
+        0.2812150865443277
+      ],
+      "pick": "FC Twente",
+      "pickProb": 0.45094524807016706,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.45094524807016706,
+          0.2678396653855052,
+          0.2812150865443277
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "11:15",
+        "league": "nl.1",
+        "home": "PSV Eindhoven",
+        "away": "Feyenoord Rotterdam",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 1302d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.20841718436984952,
+      "probs": [
+        0.5250048062541816,
+        0.2879427815769013,
+        0.18705241216891716
+      ],
+      "pick": "PSV Eindhoven",
+      "pickProb": 0.5250048062541816,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5250048062541816,
+          0.2879427815769013,
+          0.18705241216891716
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "13:00",
+        "league": "es.1",
+        "home": "Rayo Vallecano",
+        "away": "Málaga",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 2773d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7125735714945753,
+      "probs": [
+        0.48441162511277547,
+        0.2635044830713778,
+        0.2520838918158467
+      ],
+      "pick": "Rayo Vallecano",
+      "pickProb": 0.48441162511277547,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.48441162511277547,
+          0.2635044830713778,
+          0.2520838918158467
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "13:00",
+        "league": "tr.1",
+        "home": "Samsunspor",
+        "away": "Gaziantep FK",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 413d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.7008162892347328,
+      "probs": [
+        0.542712308477282,
+        0.2503342103591552,
+        0.20695348116356277
+      ],
+      "pick": "Samsunspor",
+      "pickProb": 0.542712308477282,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.542712308477282,
+          0.2503342103591552,
+          0.20695348116356277
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "14:00",
+        "league": "en.1",
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 92d",
+      "coveragePack": null,
+      "tier": "A",
+      "rawTier": "A",
+      "quality": 0.7640621598208164,
+      "probs": [
+        0.723882579448724,
+        0.18391743096781543,
+        0.0921999895834605
+      ],
+      "pick": "Brighton & Hove Albion",
+      "pickProb": 0.723882579448724,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.723882579448724,
+          0.18391743096781543,
+          0.0921999895834605
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "14:00",
+        "league": "en.1",
+        "home": "Nottingham Forest",
+        "away": "Everton",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 92d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.820387579100483,
+      "probs": [
+        0.4163560755135918,
+        0.2763230736760104,
+        0.30732085081039784
+      ],
+      "pick": "Nottingham Forest",
+      "pickProb": 0.4163560755135918,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4163560755135918,
+          0.2763230736760104,
+          0.30732085081039784
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "14:00",
+        "league": "en.1",
+        "home": "Sunderland",
+        "away": "Crystal Palace",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 91d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8099329619092522,
+      "probs": [
+        0.42585681774548256,
+        0.27741736317243615,
+        0.29672581908208123
+      ],
+      "pick": "Sunderland",
+      "pickProb": 0.42585681774548256,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.42585681774548256,
+          0.27741736317243615,
+          0.29672581908208123
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "14:00",
+        "league": "it.1",
+        "home": "Venezia",
+        "away": "Monza",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 93d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8093388108520982,
+      "probs": [
+        0.4127866270448436,
+        0.2765154871528571,
+        0.3106978858022994
+      ],
+      "pick": "Venezia",
+      "pickProb": 0.4127866270448436,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4127866270448436,
+          0.2765154871528571,
+          0.3106978858022994
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "14:30",
+        "league": "de.1",
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 92d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.6043613882367302,
+      "probs": [
+        0.6537142329700363,
+        0.21298916647727426,
+        0.13329660055268935
+      ],
+      "pick": "SC Freiburg",
+      "pickProb": 0.6537142329700363,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.6537142329700363,
+          0.21298916647727426,
+          0.13329660055268935
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "16:00",
+        "league": "tr.1",
+        "home": "Besiktas",
+        "away": "Caykur Rizespor",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 413d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.7118606550560146,
+      "probs": [
+        0.5349936494782238,
+        0.2623217383633196,
+        0.20268461215845654
+      ],
+      "pick": "Besiktas",
+      "pickProb": 0.5349936494782238,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5349936494782238,
+          0.2623217383633196,
+          0.20268461215845654
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "16:30",
+        "league": "en.1",
+        "home": "Arsenal",
+        "away": "Manchester United",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 92d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.4721912764628791,
+      "probs": [
+        0.18900087714460356,
+        0.257828515635999,
+        0.5531706072193974
+      ],
+      "pick": "Manchester United",
+      "pickProb": 0.5531706072193974,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.18900087714460356,
+          0.257828515635999,
+          0.5531706072193974
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "18:30",
+        "league": "de.1",
+        "home": "Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 92d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8193071391596184,
+      "probs": [
+        0.4520323763884099,
+        0.2723396207197223,
+        0.2756280028918678
+      ],
+      "pick": "Schalke 04",
+      "pickProb": 0.4520323763884099,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4520323763884099,
+          0.2723396207197223,
+          0.2756280028918678
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "19:45",
+        "league": "it.1",
+        "home": "Atalanta",
+        "away": "Napoli",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 2321d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.3956049666667063,
+      "probs": [
+        0.6762333108517075,
+        0.21353130041263535,
+        0.11023538873565711
+      ],
+      "pick": "Atalanta",
+      "pickProb": 0.6762333108517075,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.6762333108517075,
+          0.21353130041263535,
+          0.11023538873565711
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-20",
+        "time": "20:00",
+        "league": "nl.1",
+        "home": "PSV",
+        "away": "PEC Zwolle",
+        "provider": "OPENFOOTBALL:nl.1",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 93d",
+      "coveragePack": null,
+      "tier": "A",
+      "rawTier": "A",
+      "quality": 0.7766609792943626,
+      "probs": [
+        0.8778217562293743,
+        0.0998264805470297,
+        0.0223517632235961
+      ],
+      "pick": "PSV",
+      "pickProb": 0.8778217562293743,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.8778217562293743,
+          0.0998264805470297,
+          0.0223517632235961
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    }
+  ]
+}
