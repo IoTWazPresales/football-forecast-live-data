@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-21",
+  "targetDate": "2026-12-22",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,23 +22,26 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 12,
-    "classifiedRows": 12,
-    "FALLBACK": 4,
+    "fixturesDiscovered": 13,
+    "classifiedRows": 13,
+    "FALLBACK": 0,
     "FULL_MODEL": 0,
     "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 8,
-    "forecastRowsAvailable": 4,
-    "forecastRowsMatched": 4,
+    "UNSUPPORTED_COMPETITION": 13,
+    "forecastRowsAvailable": 0,
+    "forecastRowsMatched": 0,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
       "2026-27-portuguese-primeira-liga",
-      "2026-27-saudi-pro-league",
-      "finals",
-      "regular-season"
+      "2026-27-south-african-premiership",
+      "2026-club-friendly",
+      "2026-italian-supercoppa",
+      "apertura---finals",
+      "regular-season",
+      "round-of-32"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
     "previousProspectiveCoverageRegressions": [],
@@ -50,16 +53,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 4,
+    "rankEligibleFixtures": 0,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 4,
+    "fallbackRankEligible": 0,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-21T19:20:50Z",
+    "generatedAt": "2026-12-22T01:39:59Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -101,363 +104,9 @@
     "note": "Reference only. Ranking does not alter, remove, replace, or retrospectively optimise Test A."
   },
   "rankings": {
-    "highestRawDeployedPickProbability": [
-      {
-        "competition": "2026-27-turkish-super-lig",
-        "kickoff": "2026-12-21T17:00:00Z",
-        "home": "Trabzonspor",
-        "away": "Kocaelispor",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Trabzonspor",
-        "pickProbability": 0.6277760070685785,
-        "probabilityOutput": [
-          0.6277760070685785,
-          0.22820462618551665,
-          0.14401936674590488
-        ],
-        "tier": "C",
-        "rawTier": "C",
-        "quality": 0.5407705246517162,
-        "forecastCoverage": "stale-ish 416d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-portuguese-primeira-liga",
-        "kickoff": "2026-12-21T20:45:00Z",
-        "home": "FC Famalicao",
-        "away": "FC Porto",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "FC Porto",
-        "pickProbability": 0.6251616554757208,
-        "probabilityOutput": [
-          0.14739758597850683,
-          0.22744075854577242,
-          0.6251616554757208
-        ],
-        "tier": "B",
-        "rawTier": "B",
-        "quality": 0.8173892122110349,
-        "forecastCoverage": "stale-ish 93d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-laliga",
-        "kickoff": "2026-12-21T20:00:00Z",
-        "home": "Athletic Club",
-        "away": "Real Betis",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Athletic Club",
-        "pickProbability": 0.49602995664341315,
-        "probabilityOutput": [
-          0.49602995664341315,
-          0.26803651141915186,
-          0.23593353193743508
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.7191793936161505,
-        "forecastCoverage": "stale-ish 2346d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-english-premier-league",
-        "kickoff": "2026-12-21T20:00:00Z",
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Chelsea",
-        "pickProbability": 0.39805976658728626,
-        "probabilityOutput": [
-          0.39805976658728626,
-          0.2766587014367309,
-          0.32528153197598275
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.8157047228920714,
-        "forecastCoverage": "stale-ish 94d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      }
-    ],
+    "highestRawDeployedPickProbability": [],
     "strongestFullModelConfidence": [],
-    "fallbackOnly": [
-      {
-        "competition": "2026-27-portuguese-primeira-liga",
-        "kickoff": "2026-12-21T20:45:00Z",
-        "home": "FC Famalicao",
-        "away": "FC Porto",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "FC Porto",
-        "pickProbability": 0.6251616554757208,
-        "probabilityOutput": [
-          0.14739758597850683,
-          0.22744075854577242,
-          0.6251616554757208
-        ],
-        "tier": "B",
-        "rawTier": "B",
-        "quality": 0.8173892122110349,
-        "forecastCoverage": "stale-ish 93d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-turkish-super-lig",
-        "kickoff": "2026-12-21T17:00:00Z",
-        "home": "Trabzonspor",
-        "away": "Kocaelispor",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Trabzonspor",
-        "pickProbability": 0.6277760070685785,
-        "probabilityOutput": [
-          0.6277760070685785,
-          0.22820462618551665,
-          0.14401936674590488
-        ],
-        "tier": "C",
-        "rawTier": "C",
-        "quality": 0.5407705246517162,
-        "forecastCoverage": "stale-ish 416d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-laliga",
-        "kickoff": "2026-12-21T20:00:00Z",
-        "home": "Athletic Club",
-        "away": "Real Betis",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Athletic Club",
-        "pickProbability": 0.49602995664341315,
-        "probabilityOutput": [
-          0.49602995664341315,
-          0.26803651141915186,
-          0.23593353193743508
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.7191793936161505,
-        "forecastCoverage": "stale-ish 2346d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      },
-      {
-        "competition": "2026-27-english-premier-league",
-        "kickoff": "2026-12-21T20:00:00Z",
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "support": "FALLBACK",
-        "predictionMode": "L0 FALLBACK",
-        "pick": "Chelsea",
-        "pickProbability": 0.39805976658728626,
-        "probabilityOutput": [
-          0.39805976658728626,
-          0.2766587014367309,
-          0.32528153197598275
-        ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.8157047228920714,
-        "forecastCoverage": "stale-ish 94d",
-        "coveragePack": null,
-        "fusionEligible": false,
-        "xiState": null,
-        "scoreMarketsExist": false,
-        "scoreMarkets": null,
-        "validatedEventMarketsExist": false,
-        "validatedEventFamilies": [],
-        "predictionSource": {
-          "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-21T19:20:48.926Z",
-          "sourceLabVersion": "HBT-1.1.2L-R1",
-          "prospectiveForTargetDate": true,
-          "generalFutureLiveFeed": false
-        },
-        "forecastDecision": "MODEL_SUPPORTED",
-        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
-        "priceAssessment": {
-          "status": "PRICE_UNAVAILABLE",
-          "bookmaker": "Betway",
-          "identityMatchScore": null,
-          "markets": [],
-          "advisoryOnly": true,
-          "gatesFootballForecast": false,
-          "gatesR1Experiment": false
-        }
-      }
-    ],
+    "fallbackOnly": [],
     "validatedEventForecasts": [],
     "eventMarketExcluded": [],
     "experimentalValueVsPrice": {
@@ -474,9 +123,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 8,
+      "count": 13,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 8
+        "UNSUPPORTED_COMPETITION": 13
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
