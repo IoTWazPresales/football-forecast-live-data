@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-22",
+  "targetDate": "2026-12-23",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,26 +22,24 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 13,
-    "classifiedRows": 13,
+    "fixturesDiscovered": 16,
+    "classifiedRows": 16,
     "FALLBACK": 0,
     "FULL_MODEL": 0,
     "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 13,
+    "UNSUPPORTED_COMPETITION": 16,
     "forecastRowsAvailable": 0,
     "forecastRowsMatched": 0,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
-      "2026-27-portuguese-primeira-liga",
+      "2026-27-scottish-championship",
       "2026-27-south-african-premiership",
       "2026-club-friendly",
-      "2026-italian-supercoppa",
-      "apertura---finals",
-      "regular-season",
-      "round-of-32"
+      "apertura---grand-final",
+      "regular-season"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
     "previousProspectiveCoverageRegressions": [],
@@ -62,7 +60,7 @@
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-22T21:02:51Z",
+    "generatedAt": "2026-12-23T01:13:14Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -123,9 +121,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 13,
+      "count": 16,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 13
+        "UNSUPPORTED_COMPETITION": 16
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
