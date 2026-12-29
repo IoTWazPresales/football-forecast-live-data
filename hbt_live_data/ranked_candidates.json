@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-28",
+  "targetDate": "2026-12-29",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,16 +22,16 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 16,
-    "classifiedRows": 16,
-    "FALLBACK": 1,
+    "fixturesDiscovered": 48,
+    "classifiedRows": 48,
+    "FALLBACK": 4,
     "FULL_MODEL": 0,
     "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 15,
-    "forecastRowsAvailable": 1,
-    "forecastRowsMatched": 1,
+    "UNSUPPORTED_COMPETITION": 44,
+    "forecastRowsAvailable": 4,
+    "forecastRowsMatched": 4,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
@@ -49,16 +49,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 1,
+    "rankEligibleFixtures": 4,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 1,
+    "fallbackRankEligible": 4,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-28T18:13:54Z",
+    "generatedAt": "2026-12-29T02:00:19Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -102,23 +102,23 @@
   "rankings": {
     "highestRawDeployedPickProbability": [
       {
-        "competition": "2026-27-portuguese-primeira-liga",
-        "kickoff": "2026-12-28T18:45:00Z",
-        "home": "Gil Vicente",
-        "away": "Arouca",
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-29T20:15:00Z",
+        "home": "Everton",
+        "away": "Manchester City",
         "support": "FALLBACK",
         "predictionMode": "L0 FALLBACK",
-        "pick": "Gil Vicente",
-        "pickProbability": 0.4023180021534137,
+        "pick": "Manchester City",
+        "pickProbability": 0.5700273340459442,
         "probabilityOutput": [
-          0.4023180021534137,
-          0.27450034166355636,
-          0.3231816561830301
+          0.1821043816529429,
+          0.24786828430111282,
+          0.5700273340459442
         ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.80668402334127,
-        "forecastCoverage": "stale-ish 100d",
+        "tier": "C",
+        "rawTier": "C",
+        "quality": 0.8067352573607673,
+        "forecastCoverage": "stale-ish 101d",
         "coveragePack": null,
         "fusionEligible": false,
         "xiState": null,
@@ -128,7 +128,139 @@
         "validatedEventFamilies": [],
         "predictionSource": {
           "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-28T18:13:53.916Z",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton & Hove Albion",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Brighton & Hove Albion",
+        "pickProbability": 0.5235743135671482,
+        "probabilityOutput": [
+          0.20483266267493444,
+          0.27159302375791733,
+          0.5235743135671482
+        ],
+        "tier": "C",
+        "rawTier": "C",
+        "quality": 0.7672790339391361,
+        "forecastCoverage": "stale-ish 101d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-portuguese-primeira-liga",
+        "kickoff": "2026-12-29T18:45:00Z",
+        "home": "Casa Pia",
+        "away": "FC Famalicao",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "FC Famalicao",
+        "pickProbability": 0.5162016368157913,
+        "probabilityOutput": [
+          0.2072381971570728,
+          0.27656016602713585,
+          0.5162016368157913
+        ],
+        "tier": "C",
+        "rawTier": "C",
+        "quality": 0.7670709423691775,
+        "forecastCoverage": "stale-ish 101d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "home": "Hull City",
+        "away": "Leeds United",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Leeds United",
+        "pickProbability": 0.3848805106967529,
+        "probabilityOutput": [
+          0.3345635812916051,
+          0.28055590801164204,
+          0.3848805106967529
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.7976888692131044,
+        "forecastCoverage": "stale-ish 101d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
           "sourceLabVersion": "HBT-1.1.2L-R1",
           "prospectiveForTargetDate": true,
           "generalFutureLiveFeed": false
@@ -149,23 +281,23 @@
     "strongestFullModelConfidence": [],
     "fallbackOnly": [
       {
-        "competition": "2026-27-portuguese-primeira-liga",
-        "kickoff": "2026-12-28T18:45:00Z",
-        "home": "Gil Vicente",
-        "away": "Arouca",
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-29T20:15:00Z",
+        "home": "Everton",
+        "away": "Manchester City",
         "support": "FALLBACK",
         "predictionMode": "L0 FALLBACK",
-        "pick": "Gil Vicente",
-        "pickProbability": 0.4023180021534137,
+        "pick": "Manchester City",
+        "pickProbability": 0.5700273340459442,
         "probabilityOutput": [
-          0.4023180021534137,
-          0.27450034166355636,
-          0.3231816561830301
+          0.1821043816529429,
+          0.24786828430111282,
+          0.5700273340459442
         ],
-        "tier": "Avoid",
-        "rawTier": "Avoid",
-        "quality": 0.80668402334127,
-        "forecastCoverage": "stale-ish 100d",
+        "tier": "C",
+        "rawTier": "C",
+        "quality": 0.8067352573607673,
+        "forecastCoverage": "stale-ish 101d",
         "coveragePack": null,
         "fusionEligible": false,
         "xiState": null,
@@ -175,7 +307,139 @@
         "validatedEventFamilies": [],
         "predictionSource": {
           "type": "FROZEN_CONTROL_AUDIT",
-          "sourceExportedAt": "2026-12-28T18:13:53.916Z",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton & Hove Albion",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Brighton & Hove Albion",
+        "pickProbability": 0.5235743135671482,
+        "probabilityOutput": [
+          0.20483266267493444,
+          0.27159302375791733,
+          0.5235743135671482
+        ],
+        "tier": "C",
+        "rawTier": "C",
+        "quality": 0.7672790339391361,
+        "forecastCoverage": "stale-ish 101d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-portuguese-primeira-liga",
+        "kickoff": "2026-12-29T18:45:00Z",
+        "home": "Casa Pia",
+        "away": "FC Famalicao",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "FC Famalicao",
+        "pickProbability": 0.5162016368157913,
+        "probabilityOutput": [
+          0.2072381971570728,
+          0.27656016602713585,
+          0.5162016368157913
+        ],
+        "tier": "C",
+        "rawTier": "C",
+        "quality": 0.7670709423691775,
+        "forecastCoverage": "stale-ish 101d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      },
+      {
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "home": "Hull City",
+        "away": "Leeds United",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Leeds United",
+        "pickProbability": 0.3848805106967529,
+        "probabilityOutput": [
+          0.3345635812916051,
+          0.28055590801164204,
+          0.3848805106967529
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.7976888692131044,
+        "forecastCoverage": "stale-ish 101d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2026-12-29T02:00:17.752Z",
           "sourceLabVersion": "HBT-1.1.2L-R1",
           "prospectiveForTargetDate": true,
           "generalFutureLiveFeed": false
@@ -209,9 +473,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 15,
+      "count": 44,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 15
+        "UNSUPPORTED_COMPETITION": 44
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
