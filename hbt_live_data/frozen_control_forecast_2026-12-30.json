@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "HBT-FROZEN-CONTROL-FORECAST-1",
+  "sourceFile": "exact HBT-0.4a frozen browser deployment snapshot",
+  "sourceExportedAt": "2026-12-29T22:45:27.515Z",
+  "sourceLabVersion": "HBT-1.1.2L-R1",
+  "sourceEngineVersion": "HBT-0.4a exact frozen L0 snapshot bridge",
+  "targetDate": "2026-12-30",
+  "policy": {
+    "prospectiveExport": true,
+    "bookmakerOddsUsed": false,
+    "bookmakerOddsUsedInSimulation": false,
+    "predictiveModelMutated": false,
+    "retrainingPerformed": false,
+    "retuningPerformed": false,
+    "generalFutureLiveFeed": false,
+    "scope": "Date-scoped forecasts emitted only after exact HBT-0.4a frozen-state golden parity.",
+    "missingFixtureSemantics": "unknown/not forecast in this export; never infer a probability",
+    "goldenParityRequired": true,
+    "goldenParityTolerance": 1e-9,
+    "targetStateAsOfExclusive": "2026-12-30"
+  },
+  "bridge": {
+    "version": "HBT-FROZEN-FORECAST-BRIDGE-1.4-EXACT-SNAPSHOT",
+    "weightsSource": "exact frozen HBT-0.4a browser snapshot",
+    "snapshotCreated": "2026-09-11T20:30:57.701Z",
+    "snapshotDataCutoff": "2026-09-07",
+    "sourceSnapshotSha256": "c9b53377b8733d63a50413d7a1d3b3287c49c686e24eb75f944861423c3e8eb8",
+    "compactPayloadSha256": "3921c17a6f496412ddfb4e1a22d66d102cf58ccae2e0204d796422d526ce0cdb",
+    "goldenForecastDate": "2026-09-15",
+    "goldenMaxAbsError": 1.1102230246251565e-16,
+    "targetStateAsOfExclusive": "2026-12-30",
+    "incrementalMatches": 146,
+    "sourceFailures": [
+      {
+        "source": "2026-27/sco.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/tr.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/uefa.cl",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "crossLeagueLinks": 0,
+    "newStates": 4,
+    "unresolvedUpdates": 0,
+    "excluded": [
+      {
+        "fixture": "Estoril vs Alverca",
+        "league": "pt.1",
+        "reason": "unresolved team identity"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Coventry City",
+        "away": "Brentford",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 103d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.49239773794848113,
+      "probs": [
+        0.1778807869509912,
+        0.2657033110066494,
+        0.5564159020423595
+      ],
+      "pick": "Brentford",
+      "pickProb": 0.5564159020423595,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.1778807869509912,
+          0.2657033110066494,
+          0.5564159020423595
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Crystal Palace",
+        "away": "AFC Bournemouth",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 101d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7859236016709353,
+      "probs": [
+        0.30557403804081407,
+        0.272339607115336,
+        0.42208635484385
+      ],
+      "pick": "AFC Bournemouth",
+      "pickProb": 0.42208635484385,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.30557403804081407,
+          0.272339607115336,
+          0.42208635484385
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Fulham",
+        "away": "Arsenal",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 102d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.448948765884475,
+      "probs": [
+        0.5658093698710477,
+        0.24287902331326272,
+        0.19131160681568962
+      ],
+      "pick": "Fulham",
+      "pickProb": 0.5658093698710477,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5658093698710477,
+          0.24287902331326272,
+          0.19131160681568962
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Manchester United",
+        "away": "Sunderland",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 101d",
+      "coveragePack": null,
+      "tier": "B",
+      "rawTier": "B",
+      "quality": 0.800613075878464,
+      "probs": [
+        0.6110248360045114,
+        0.2346206031197106,
+        0.154354560875778
+      ],
+      "pick": "Manchester United",
+      "pickProb": 0.6110248360045114,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.6110248360045114,
+          0.2346206031197106,
+          0.154354560875778
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "league": "en.1",
+        "home": "Newcastle United",
+        "away": "Nottingham Forest",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 102d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7885788518645186,
+      "probs": [
+        0.4555093297580607,
+        0.2753181933726082,
+        0.26917247686933105
+      ],
+      "pick": "Newcastle United",
+      "pickProb": 0.4555093297580607,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4555093297580607,
+          0.2753181933726082,
+          0.26917247686933105
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "20:15",
+        "league": "en.1",
+        "home": "Aston Villa",
+        "away": "Liverpool",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 102d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8075545705918895,
+      "probs": [
+        0.4295910384321302,
+        0.26848483956407,
+        0.30192412200379976
+      ],
+      "pick": "Aston Villa",
+      "pickProb": 0.4295910384321302,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4295910384321302,
+          0.26848483956407,
+          0.30192412200379976
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "20:15",
+        "league": "en.1",
+        "home": "Ipswich Town",
+        "away": "Chelsea",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 103d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.7968220733346871,
+      "probs": [
+        0.23184592607413565,
+        0.2649416947823643,
+        0.5032123791435
+      ],
+      "pick": "Chelsea",
+      "pickProb": 0.5032123791435,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.23184592607413565,
+          0.2649416947823643,
+          0.5032123791435
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    }
+  ]
+}
