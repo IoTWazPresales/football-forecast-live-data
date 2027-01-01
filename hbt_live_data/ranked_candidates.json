@@ -1,7 +1,7 @@
 {
   "schemaVersion": "HBT-SLATE-RANKING-2",
   "version": "HBT-SLATE-RANKER-2.2",
-  "targetDate": "2026-12-31",
+  "targetDate": "2027-01-01",
   "status": "RANKING_READY",
   "policy": {
     "discoveryGateRequired": true,
@@ -22,22 +22,20 @@
     "intelligenceIntegrityMode": "UPSTREAM_GUARD_LATCH_VERIFIED"
   },
   "coverage": {
-    "fixturesDiscovered": 10,
-    "classifiedRows": 10,
-    "FALLBACK": 0,
+    "fixturesDiscovered": 38,
+    "classifiedRows": 38,
+    "FALLBACK": 1,
     "FULL_MODEL": 0,
     "INSUFFICIENT_DATA": 0,
     "NOT_YET_READY": 0,
     "SOURCE_FAILURE": 0,
-    "UNSUPPORTED_COMPETITION": 10,
-    "forecastRowsAvailable": 0,
-    "forecastRowsMatched": 0,
+    "UNSUPPORTED_COMPETITION": 37,
+    "forecastRowsAvailable": 1,
+    "forecastRowsMatched": 1,
     "knownForecastsMissedByDiscovery": 0,
     "knownForecastDiscoveryMisses": [],
     "unsupportedCompetitions": [
       "2026-27-saudi-pro-league",
-      "2026-club-friendly",
-      "5th-round",
       "regular-season"
     ],
     "previousProspectiveScoredNowUnsupported": 0,
@@ -50,16 +48,16 @@
     "knownForecastCoverageComplete": true,
     "discoveryComplete": true,
     "previousProspectiveCoverageConsistent": true,
-    "rankEligibleFixtures": 0,
+    "rankEligibleFixtures": 1,
     "fullModelRankEligible": 0,
-    "fallbackRankEligible": 0,
+    "fallbackRankEligible": 1,
     "note": "Discovery completeness means configured public sources reconciled all known date-scoped HBT forecasts; it is not a claim of universal world-football coverage."
   },
   "priceLayer": {
     "status": "PRICE_SOURCE_UNCONFIGURED",
     "provider": "Odds-API.io",
     "primaryBookmaker": "Betway",
-    "generatedAt": "2026-12-31T19:02:29Z",
+    "generatedAt": "2027-01-01T00:15:58Z",
     "pricedFixtures": 0,
     "advisoryOnly": true,
     "note": "Prices annotate model calls after prediction. They do not alter HBT probabilities, simulation or R1 experiment eligibility."
@@ -101,9 +99,99 @@
     "note": "Reference only. Ranking does not alter, remove, replace, or retrospectively optimise Test A."
   },
   "rankings": {
-    "highestRawDeployedPickProbability": [],
+    "highestRawDeployedPickProbability": [
+      {
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2027-01-01T20:00:00Z",
+        "home": "Leeds United",
+        "away": "Everton",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Leeds United",
+        "pickProbability": 0.4332063509272042,
+        "probabilityOutput": [
+          0.4332063509272042,
+          0.2773804216172247,
+          0.289413227455571
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.806805907162314,
+        "forecastCoverage": "stale-ish 104d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2027-01-01T00:15:57.698Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      }
+    ],
     "strongestFullModelConfidence": [],
-    "fallbackOnly": [],
+    "fallbackOnly": [
+      {
+        "competition": "2026-27-english-premier-league",
+        "kickoff": "2027-01-01T20:00:00Z",
+        "home": "Leeds United",
+        "away": "Everton",
+        "support": "FALLBACK",
+        "predictionMode": "L0 FALLBACK",
+        "pick": "Leeds United",
+        "pickProbability": 0.4332063509272042,
+        "probabilityOutput": [
+          0.4332063509272042,
+          0.2773804216172247,
+          0.289413227455571
+        ],
+        "tier": "Avoid",
+        "rawTier": "Avoid",
+        "quality": 0.806805907162314,
+        "forecastCoverage": "stale-ish 104d",
+        "coveragePack": null,
+        "fusionEligible": false,
+        "xiState": null,
+        "scoreMarketsExist": false,
+        "scoreMarkets": null,
+        "validatedEventMarketsExist": false,
+        "validatedEventFamilies": [],
+        "predictionSource": {
+          "type": "FROZEN_CONTROL_AUDIT",
+          "sourceExportedAt": "2027-01-01T00:15:57.698Z",
+          "sourceLabVersion": "HBT-1.1.2L-R1",
+          "prospectiveForTargetDate": true,
+          "generalFutureLiveFeed": false
+        },
+        "forecastDecision": "MODEL_SUPPORTED",
+        "r1ExperimentDecision": "ELIGIBLE_MODEL_ONLY",
+        "priceAssessment": {
+          "status": "PRICE_UNAVAILABLE",
+          "bookmaker": "Betway",
+          "identityMatchScore": null,
+          "markets": [],
+          "advisoryOnly": true,
+          "gatesFootballForecast": false,
+          "gatesR1Experiment": false
+        }
+      }
+    ],
     "validatedEventForecasts": [],
     "eventMarketExcluded": [],
     "experimentalValueVsPrice": {
@@ -120,9 +208,9 @@
       "reason": "Bookmaker price is reported downstream for money/value/CLV analysis. It does not decide what HBT thinks will happen or whether a model-supported R1 test is eligible."
     },
     "unsupportedOrIgnored": {
-      "count": 10,
+      "count": 37,
       "bySupportState": {
-        "UNSUPPORTED_COMPETITION": 10
+        "UNSUPPORTED_COMPETITION": 37
       },
       "detailSource": "slate_scanner.json",
       "reason": "Not silently dropped; full discovered fixture rows and exclusion reasons remain in the scanner output."
