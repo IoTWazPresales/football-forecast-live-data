@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "HBT-INTERNATIONAL-INTELLIGENCE-3",
+  "version": "HBT-1.4-INTERNATIONAL-INTELLIGENCE-3-RECENT-INTERACTION",
+  "generatedAt": "2027-01-01T23:42:52Z",
+  "targetDate": "2027-01-02",
+  "source": "hbt_international_prospective_2027-01-02.json",
+  "policy": {
+    "researchOnly": true,
+    "frozenHBT112Mutated": false,
+    "domesticForecastsMutated": false,
+    "bookmakerOddsRead": false,
+    "missingIsZero": false,
+    "missingContributionNeutral": true,
+    "automaticPromotion": false,
+    "automaticFunding": false
+  },
+  "historySource": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/394fe81893b062fbc2cf6257e988ac7cc4c039a1/results.csv",
+    "commit": "394fe81893b062fbc2cf6257e988ac7cc4c039a1",
+    "sha256": "df35268f8fc341ff7fb93d448b4e40356676ac35300a6b4461fd199a99ac1514",
+    "rows": 49547,
+    "firstDate": "1872-11-30",
+    "lastDate": "2026-08-26"
+  },
+  "recentSupplement": {
+    "attemptedDays": 45,
+    "loadedDays": 45,
+    "failedDays": 0,
+    "addedMatches": 34,
+    "from": "2026-11-18",
+    "through": "2027-01-01"
+  },
+  "validation": {
+    "selectionWindow": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "holdoutWindow": [
+      "2025-01-01",
+      "2027-01-02"
+    ],
+    "baseParams": {
+      "eloSlope": 1.4,
+      "homeLogit": 0.15,
+      "drawIntercept": 0.0,
+      "drawMismatchPenalty": 0.4
+    },
+    "selectedRecentWeights": {
+      "pointsShare": -0.2,
+      "goalDifference": 0.1,
+      "opponentStrength": 0.15,
+      "rest": 0.05
+    },
+    "selection": {
+      "n": 2285,
+      "logLoss": 0.8803430424395654,
+      "brier": 0.5182725494244027,
+      "accuracy": 0.600875273522976,
+      "topPickECE": 0.022516177614832395
+    },
+    "holdout": {
+      "n": 1486,
+      "logLoss": 0.8389891047135033,
+      "brier": 0.49152970721345784,
+      "accuracy": 0.6157469717362046,
+      "topPickECE": 0.01767429058306332
+    },
+    "structuralOnlyHoldout": {
+      "n": 1486,
+      "logLoss": 0.8464267846421738,
+      "brier": 0.4955765016498945,
+      "accuracy": 0.6137281292059219,
+      "topPickECE": 0.029537439132332977
+    },
+    "improvesHoldoutLogLossAndBrier": true,
+    "promotionAllowed": false,
+    "promotionBlock": "requires clean prospective confirmation and broader HBT-1.4 interaction/ablation validation"
+  },
+  "summary": {
+    "prospectiveRows": 1,
+    "recentInteractionApplied": 1,
+    "fundedRows": 0
+  },
+  "prospectiveCandidates": [
+    {
+      "fixture": {
+        "home": "Saudi Arabia",
+        "away": "Jordan",
+        "kickoff": "2027-01-02T15:00:00Z",
+        "competition": "2027-international-friendly",
+        "competitionSlug": "2027-international-friendly"
+      },
+      "domain": "NATIONAL_FRIENDLY",
+      "predictionMode": "INTERNATIONAL_STRUCTURAL_PLUS_RECENT_CHALLENGER_V3",
+      "probs": {
+        "H": 0.4468490579143233,
+        "D": 0.2958896485736662,
+        "A": 0.2572612935120105
+      },
+      "pick": "H",
+      "pickProbability": 0.4468490579143233,
+      "derivedMarkets": {
+        "1X": {
+          "p": 0.7427387064879895,
+          "fairOdds": 1.346368502495932
+        },
+        "X2": {
+          "p": 0.5531509420856766,
+          "fairOdds": 1.8078248158259698
+        },
+        "12": {
+          "p": 0.7041103514263338,
+          "fairOdds": 1.420231925257561
+        },
+        "HOME_DNB": {
+          "winP": 0.4468490579143233,
+          "pushP": 0.2958896485736662,
+          "lossP": 0.2572612935120105,
+          "conditionalP": 0.6346292978211867,
+          "fairOdds": 1.575723029858858
+        },
+        "AWAY_DNB": {
+          "winP": 0.2572612935120105,
+          "pushP": 0.2958896485736662,
+          "lossP": 0.4468490579143233,
+          "conditionalP": 0.3653707021788132,
+          "fairOdds": 2.736946323382541
+        }
+      },
+      "quality": 0.7999999999999999,
+      "state": {
+        "home": {
+          "elo": 1684.0623689795716,
+          "recentN": 8,
+          "goalsForMean": 0.75,
+          "goalsAgainstMean": 1.625,
+          "pointsShare": 0.25,
+          "recentOpponentEloMean": 1781.7956347853437,
+          "daysSinceMatch": 190
+        },
+        "away": {
+          "elo": 1687.8923778127053,
+          "recentN": 8,
+          "goalsForMean": 1.25,
+          "goalsAgainstMean": 2.625,
+          "pointsShare": 0.08333333333333333,
+          "recentOpponentEloMean": 1865.4329947361648,
+          "daysSinceMatch": 189
+        },
+        "eloDiffWithHomeAdvantage": 61.16999116686634
+      },
+      "intelligenceCoverage": {
+        "structuralInternationalState": true,
+        "recentInternationalPerformance": true,
+        "freshInternationalState": false,
+        "clubToCountryPlayerTransfer": false,
+        "confirmedXI": false,
+        "tacticalMatchup": false,
+        "shotStoppingGoalkeeper": false,
+        "setPieces": false,
+        "referee": false,
+        "weatherVenue": false,
+        "motivationCompetition": false,
+        "recentPerformanceInteractionTested": true
+      },
+      "execution": {
+        "class": "R0_SHADOW_RESEARCH",
+        "fundingAllowed": false,
+        "reason": "international challenger remains unpromoted; recent interaction is research-only"
+      },
+      "venueContext": {
+        "status": "HOME_CONTEXT_UNVERIFIED",
+        "neutralSite": null,
+        "venue": {
+          "name": null,
+          "city": null,
+          "country": null
+        },
+        "venueCountryEvidence": "no explicit neutral flag and no usable venue-country identity",
+        "homeAdvantageApplied": true,
+        "homeContextProbability": {
+          "H": 0.45156730249142124,
+          "D": 0.29514284683772257,
+          "A": 0.2532898506708563
+        },
+        "noHomeAdvantageProbability": {
+          "H": 0.3292946774452947,
+          "D": 0.33246282458813653,
+          "A": 0.33824249796656874
+        },
+        "probabilityContextVerified": false
+      },
+      "sourceFixtureId": "401931515",
+      "capture": {
+        "capturedAt": "2027-01-01T23:42:41.245047Z",
+        "kickoffUtc": "2027-01-02T15:00:00Z",
+        "leadMinutes": 917.31258255,
+        "statusAtCapture": "PRE_KICKOFF"
+      },
+      "eventIdentity": {
+        "eventId": "401931515",
+        "home": "Saudi Arabia",
+        "away": "Jordan",
+        "kickoff": "2027-01-02T15:00Z",
+        "neutralSite": null,
+        "neutralSiteRawPresent": false,
+        "venue": {
+          "name": null,
+          "city": null,
+          "country": null
+        },
+        "eventSeason": {
+          "year": 2027,
+          "type": 14609,
+          "slug": "2027-international-friendly"
+        },
+        "competitionLeague": null,
+        "competitionType": null,
+        "status": {
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "officialXI": {
+        "available": true,
+        "endpoint": "ESPN_ALL_SUMMARY",
+        "confirmedXI": false,
+        "rosterSides": 2,
+        "starterCounts": [
+          0,
+          0
+        ],
+        "leagueIdentity": {
+          "id": "3922",
+          "name": "International Friendly",
+          "slug": "fifa.friendly",
+          "abbreviation": "Men's International Friendly"
+        },
+        "rosters": [
+          {
+            "teamId": "655",
+            "team": "Saudi Arabia",
+            "starters": 0,
+            "players": []
+          },
+          {
+            "teamId": "2917",
+            "team": "Jordan",
+            "starters": 0,
+            "players": []
+          }
+        ]
+      },
+      "resolvedCompetition": {
+        "id": "3922",
+        "name": "International Friendly",
+        "slug": "fifa.friendly",
+        "abbreviation": "Men's International Friendly"
+      },
+      "resolvedNamespaceBlock": null,
+      "cleanProspectiveEligible": false,
+      "recentPerformanceInteraction": {
+        "selectedWeights": [
+          -0.2,
+          0.1,
+          0.15,
+          0.05
+        ],
+        "explanation": {
+          "pointsShareDiff": 0.16666666666666669,
+          "recentGoalDiffDiff": 0.5,
+          "recentOpponentStrengthDiff": -0.20909339987705267,
+          "restDiffScaled": 0.03333333333333333,
+          "availability": {
+            "pointsShare": true,
+            "goalsForMean": true,
+            "goalsAgainstMean": true,
+            "recentOpponentEloMean": true,
+            "daysSinceMatch": true
+          },
+          "weights": {
+            "pointsShare": -0.2,
+            "goalDifference": 0.1,
+            "opponentStrength": 0.15,
+            "rest": 0.05
+          },
+          "contributions": [
+            -0.03333333333333334,
+            0.05,
+            -0.031364009981557896,
+            0.0016666666666666668
+          ],
+          "totalLogitAdjustment": -0.013030676648224566
+        },
+        "validatedHoldoutImprovement": true,
+        "predictiveInfluenceAllowedInResearchChallenger": true
+      },
+      "baseStructuralProbabilityBeforeRecentInteraction": {
+        "H": 0.45156730249142124,
+        "D": 0.29514284683772257,
+        "A": 0.2532898506708563
+      }
+    }
+  ]
+}
