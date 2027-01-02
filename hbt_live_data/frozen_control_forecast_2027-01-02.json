@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "HBT-FROZEN-CONTROL-FORECAST-1",
+  "sourceFile": "exact HBT-0.4a frozen browser deployment snapshot",
+  "sourceExportedAt": "2027-01-02T02:25:52.924Z",
+  "sourceLabVersion": "HBT-1.1.2L-R1",
+  "sourceEngineVersion": "HBT-0.4a exact frozen L0 snapshot bridge",
+  "targetDate": "2027-01-02",
+  "policy": {
+    "prospectiveExport": true,
+    "bookmakerOddsUsed": false,
+    "bookmakerOddsUsedInSimulation": false,
+    "predictiveModelMutated": false,
+    "retrainingPerformed": false,
+    "retuningPerformed": false,
+    "generalFutureLiveFeed": false,
+    "scope": "Date-scoped forecasts emitted only after exact HBT-0.4a frozen-state golden parity.",
+    "missingFixtureSemantics": "unknown/not forecast in this export; never infer a probability",
+    "goldenParityRequired": true,
+    "goldenParityTolerance": 1e-9,
+    "targetStateAsOfExclusive": "2027-01-02"
+  },
+  "bridge": {
+    "version": "HBT-FROZEN-FORECAST-BRIDGE-1.4-EXACT-SNAPSHOT",
+    "weightsSource": "exact frozen HBT-0.4a browser snapshot",
+    "snapshotCreated": "2026-09-11T20:30:57.701Z",
+    "snapshotDataCutoff": "2026-09-07",
+    "sourceSnapshotSha256": "c9b53377b8733d63a50413d7a1d3b3287c49c686e24eb75f944861423c3e8eb8",
+    "compactPayloadSha256": "3921c17a6f496412ddfb4e1a22d66d102cf58ccae2e0204d796422d526ce0cdb",
+    "goldenForecastDate": "2026-09-15",
+    "goldenMaxAbsError": 1.1102230246251565e-16,
+    "targetStateAsOfExclusive": "2027-01-02",
+    "incrementalMatches": 146,
+    "sourceFailures": [
+      {
+        "source": "2026-27/sco.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/tr.1",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      },
+      {
+        "source": "2026-27/uefa.cl",
+        "status": "failed",
+        "matches": 0,
+        "error": "404 Not Found"
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "crossLeagueLinks": 0,
+    "newStates": 4,
+    "unresolvedUpdates": 0,
+    "excluded": [
+      {
+        "fixture": "Cagliari vs Genoa",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Rayo Vallecano vs Atlético Madrid",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Fiorentina vs Lazio",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Levante vs Valencia",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Brest vs Marseille",
+        "league": "fr.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "AS Roma vs Frosinone",
+        "league": "it.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Real Sociedad vs Osasuna",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Espanyol vs Barcelona",
+        "league": "es.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "AS Monaco vs Nice",
+        "league": "fr.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Toulouse vs Angers",
+        "league": "fr.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Troyes vs Stade Rennais",
+        "league": "fr.1",
+        "reason": "unresolved team identity"
+      },
+      {
+        "fixture": "Sporting CP vs Santa Clara",
+        "league": "pt.1",
+        "reason": "unresolved team identity"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "12:30",
+        "league": "en.1",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7664735888293395,
+      "probs": [
+        0.43339443546672773,
+        0.26619434249657564,
+        0.3004112220366965
+      ],
+      "pick": "Brighton & Hove Albion",
+      "pickProb": 0.43339443546672773,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.43339443546672773,
+          0.26619434249657564,
+          0.3004112220366965
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "14:00",
+        "league": "it.1",
+        "home": "Torino",
+        "away": "Venezia",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.8027085553431678,
+      "probs": [
+        0.5782776308254649,
+        0.2461222784913581,
+        0.17560009068317697
+      ],
+      "pick": "Torino",
+      "pickProb": 0.5782776308254649,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5782776308254649,
+          0.2461222784913581,
+          0.17560009068317697
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "15:00",
+        "league": "en.1",
+        "home": "Arsenal",
+        "away": "Ipswich Town",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.4752460099407614,
+      "probs": [
+        0.4757089390642881,
+        0.2684444328674637,
+        0.2558466280682481
+      ],
+      "pick": "Arsenal",
+      "pickProb": 0.4757089390642881,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.4757089390642881,
+          0.2684444328674637,
+          0.2558466280682481
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "15:00",
+        "league": "en.1",
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 106d",
+      "coveragePack": null,
+      "tier": "B",
+      "rawTier": "B",
+      "quality": 0.7646089338406363,
+      "probs": [
+        0.5891494111116791,
+        0.23646557945223,
+        0.17438500943609092
+      ],
+      "pick": "Brentford",
+      "pickProb": 0.5891494111116791,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.5891494111116791,
+          0.23646557945223,
+          0.17438500943609092
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "15:00",
+        "league": "en.1",
+        "home": "Liverpool",
+        "away": "Coventry City",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "C",
+      "rawTier": "C",
+      "quality": 0.5099837489041134,
+      "probs": [
+        0.6990640343109494,
+        0.19836323798256122,
+        0.10257272770648934
+      ],
+      "pick": "Liverpool",
+      "pickProb": 0.6990640343109494,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.6990640343109494,
+          0.19836323798256122,
+          0.10257272770648934
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "15:00",
+        "league": "en.1",
+        "home": "Nottingham Forest",
+        "away": "Fulham",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.8066018326184661,
+      "probs": [
+        0.46698404628304635,
+        0.26666556580163303,
+        0.26635038791532056
+      ],
+      "pick": "Nottingham Forest",
+      "pickProb": 0.46698404628304635,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.46698404628304635,
+          0.26666556580163303,
+          0.26635038791532056
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "15:00",
+        "league": "en.1",
+        "home": "Sunderland",
+        "away": "Hull City",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7971878305644775,
+      "probs": [
+        0.45691601808056725,
+        0.27232426573740487,
+        0.27075971618202777
+      ],
+      "pick": "Sunderland",
+      "pickProb": 0.45691601808056725,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.45691601808056725,
+          0.27232426573740487,
+          0.27075971618202777
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "17:30",
+        "league": "en.1",
+        "home": "AFC Bournemouth",
+        "away": "Aston Villa",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7773140851539336,
+      "probs": [
+        0.45536434774535717,
+        0.26808198022855273,
+        0.27655367202609016
+      ],
+      "pick": "AFC Bournemouth",
+      "pickProb": 0.45536434774535717,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.45536434774535717,
+          0.26808198022855273,
+          0.27655367202609016
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "19:45",
+        "league": "it.1",
+        "home": "Monza",
+        "away": "AC Milan",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 106d",
+      "coveragePack": null,
+      "tier": "B",
+      "rawTier": "B",
+      "quality": 0.7947650908682772,
+      "probs": [
+        0.1379875309568218,
+        0.23318666339022417,
+        0.628825805652954
+      ],
+      "pick": "AC Milan",
+      "pickProb": 0.628825805652954,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.1379875309568218,
+          0.23318666339022417,
+          0.628825805652954
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "20:00",
+        "league": "fr.1",
+        "home": "Lorient",
+        "away": "AJ Auxerre",
+        "provider": "ESPN_ALL",
+        "sourceStatus": "loaded"
+      },
+      "coverage": "stale-ish 105d",
+      "coveragePack": null,
+      "tier": "Avoid",
+      "rawTier": "Avoid",
+      "quality": 0.7813645399648604,
+      "probs": [
+        0.48706922426058524,
+        0.2604205628700871,
+        0.25251021286932773
+      ],
+      "pick": "Lorient",
+      "pickProb": 0.48706922426058524,
+      "predictionMode": "L0 FALLBACK",
+      "fusionEligible": false,
+      "layerPredictions": {
+        "L0": [
+          0.48706922426058524,
+          0.2604205628700871,
+          0.25251021286932773
+        ]
+      },
+      "intelligenceStatus": null,
+      "scoreMarkets": null
+    }
+  ]
+}
